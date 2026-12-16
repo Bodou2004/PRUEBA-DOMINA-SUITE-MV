@@ -3155,6 +3155,15 @@ PERPLO.Core.define('mv/preload', ['core/params', 'core/preload', 'core/lru', 'co
     }
 
     // Hook Scene_Boot.prototype.start: computes preload plan and keeps original boot flow intact (CustomLogo, etc.)
+    if (typeof Graphics !== 'undefined' && Graphics.setLoadingImage) {
+        const _setLoadingImage = Graphics.setLoadingImage;
+        Graphics.setLoadingImage = function (src) {
+            return _setLoadingImage.call(this, src === 'img/system/Loading.png' ? 'img/perplo/preload/loading.png' : src);
+        };
+        if (Graphics._loadingImage && Graphics._loadingImage.src && Graphics._loadingImage.src.indexOf('img/system/Loading.png') >= 0) {
+            Graphics.setLoadingImage('img/perplo/preload/loading.png');
+        }
+    }
     if (typeof Scene_Boot !== 'undefined') {
         const _Scene_Boot_isReady = Scene_Boot.prototype.isReady;
         Scene_Boot.prototype.isReady = function () {
