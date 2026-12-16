@@ -674,7 +674,8 @@ var PERPLO = PERPLO || {};
     const fs = Utils.isNwjs() ? require('fs') : null;
     const root = fs ? require('path').dirname(process.mainModule.filename) : '';
     const bustName = actor => 'bust_' + actor.name();
-    const hasBust = actor => !!(fs && actor) && ['.png', '.rpgmvp'].some(e => fs.existsSync(require('path').join(root, P.bustDir, bustName(actor) + e)));
+    const WEB_BUSTS = new Set(['Arex', 'Boro', 'Elsryn', 'Fleur', 'Liyue', 'Lysma', 'Martín', 'Mbazren']);
+    const hasBust = actor => !!actor && (fs ? ['.png', '.rpgmvp'].some(e => fs.existsSync(require('path').join(root, P.bustDir, bustName(actor) + e))) : WEB_BUSTS.has(actor.name()));
     const bustOf = actor => (hasBust(actor) ? ImageManager.loadBitmap(P.bustDir, bustName(actor)) : null);
     // The bust in a box of a window, standing on its bottom; the face when there is none.
     function drawBust(win, actor, x, y, w, h) {

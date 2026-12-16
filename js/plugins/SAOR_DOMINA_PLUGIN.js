@@ -3007,7 +3007,7 @@ SAOR.DOMINA.define('host/data', ['core/util', 'combat/rules', 'world/route', 'wo
         }
         db[kind][json.id] = json;
         files[kind][json.id] = file;
-        const size = kind === 'sheets' && imageSize(json.image);
+        const size = kind === 'sheets' && (imageSize(json.image) || (json.image === 'img/characters/DOMINA_Boro.png' ? { width: 1152, height: 864 } : null));
         if (size && isPlayerImage(size) && json.layout !== 'SAOR-PLAYER') {
           placeBlocks(json, size);
           U.log('hoja ' + json.id + ': su imagen es una hoja SAOR-PLAYER; sus bloques van donde dice esa disposición');
