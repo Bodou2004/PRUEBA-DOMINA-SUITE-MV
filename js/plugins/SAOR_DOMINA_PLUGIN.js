@@ -3086,8 +3086,10 @@ SAOR.DOMINA.define('host/data', ['core/util', 'combat/rules', 'world/route', 'wo
   function dominaSheets() {
     const base = db.sheets[(raw.actors[0] || { json: {} }).json.sheet] || Object.values(db.sheets)[0];
     const used = new Set(Object.values(db.sheets).map(s => s.image));
-    if (base) listProject('img/characters', '.png').filter(isDomina).forEach(name => {
-      const image = 'img/characters/' + name + '.png', size = imageSize(image);
+    const disk = listProject('img/characters', '.png').filter(isDomina);
+    const names = disk.length ? disk : ['DOMINA_AREX', 'DOMINA_Boro', 'DOMINA_BoroPlayer', 'DOMINA_FLEUR', 'DOMINA_lysma'];
+    if (base) names.forEach(name => {
+      const image = 'img/characters/' + name + '.png', size = imageSize(image) || { width: 1152, height: 864 };
       if (!size || db.sheets[name] || used.has(image)) return;
       db.sheets[name] = sheetFromTemplate(base, name, size);
       refresh('sheets', db.sheets[name]);
