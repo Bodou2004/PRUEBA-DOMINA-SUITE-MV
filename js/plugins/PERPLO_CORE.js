@@ -3156,6 +3156,11 @@ PERPLO.Core.define('mv/preload', ['core/params', 'core/preload', 'core/lru', 'co
 
     // Hook Scene_Boot.prototype.start: computes preload plan and keeps original boot flow intact (CustomLogo, etc.)
     if (typeof Scene_Boot !== 'undefined') {
+        const _Scene_Boot_isReady = Scene_Boot.prototype.isReady;
+        Scene_Boot.prototype.isReady = function () {
+            if (_rawConfig === null && (!Utils.isNwjs || !Utils.isNwjs())) return false;
+            return _Scene_Boot_isReady.apply(this, arguments);
+        };
         const _Scene_Boot_start = Scene_Boot.prototype.start;
         Scene_Boot.prototype.start = function () {
             if (!DataManager.isBattleTest() && !DataManager.isEventTest() && !_hasPreloaded) {
