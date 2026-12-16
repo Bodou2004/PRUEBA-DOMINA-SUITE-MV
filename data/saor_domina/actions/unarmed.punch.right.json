@@ -1,0 +1,234 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "unarmed.punch.right",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Sin arma, primer golpe: mano derecha (bloque 19 de la hoja SAOR-PLAYER). Empuja poco (8 px): es un golpe, y así llega el siguiente. Lo que viene después lo dice el grafo de golpes del arma «Sin arma» (actionSet.chain): pulsado a tiempo, la mano izquierda cuando la recuperación ya se vio; tras una pausa, la patada izquierda. Aturde 22 ticks: lo bastante para que llegue el siguiente golpe, que sale cuando la recuperación ya se vio (0.85.0).",
+ "input": "attack",
+ "damage": {
+  "attack": true
+ },
+ "costPolicy": {
+  "mode": "none",
+  "reason": "golpe sin arma: no cuesta nada"
+ },
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "move"
+   ]
+  },
+  {
+   "from": "startup",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  },
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  }
+ ],
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 22,
+   "knockbackPx": 8
+  }
+ },
+ "movement": 19,
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b19.down.p2",
+    "hitboxes": [
+     {
+      "x": -26,
+      "y": -13,
+      "width": 51,
+      "height": 35
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.down.p1",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b19.left.p2",
+    "hitboxes": [
+     {
+      "x": -44,
+      "y": -72,
+      "width": 34,
+      "height": 73
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.left.p1",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b19.right.p2",
+    "hitboxes": [
+     {
+      "x": 10,
+      "y": -72,
+      "width": 34,
+      "height": 73
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.right.p1",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b19.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b19.up.p2",
+    "hitboxes": [
+     {
+      "x": -32,
+      "y": -86,
+      "width": 61,
+      "height": 50
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b19.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.up.p1",
+    "hitboxes": []
+   }
+  ]
+ }
+}

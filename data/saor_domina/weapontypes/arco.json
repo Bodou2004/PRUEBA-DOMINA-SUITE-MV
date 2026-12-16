@@ -1,0 +1,10 @@
+{
+ "schema": "saor.domina.weapontype",
+ "schemaVersion": 1,
+ "id": "arco",
+ "name": "Arco",
+ "behavior": "bow",
+ "from": "bow",
+ "mvType": 7,
+ "note": "Objeto especial: va en la tecla T o U y dispara flechas, que gasta. Uno nuevo copia el objeto especial «bow»."
+}

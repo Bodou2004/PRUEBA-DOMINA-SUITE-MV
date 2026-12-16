@@ -1,0 +1,23 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "hookshot",
+ "name": "Gancho",
+ "type": "hookshot",
+ "note": "Objeto especial: un arma especial de la base de datos con <SAOR Objeto: hookshot> en su nota. Se engancha a los eventos con «SAOR enganche» en su página y te lleva hasta ellos (pullSpeedPx); trae el botín y los eventos con «SAOR atraible». El gancho se dibuja con el icono de su arma (icon 0) y una cadena.",
+ "action": "player.hookshot",
+ "effect": "hookshot.chain",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "cooldownTicks": 10,
+ "projectile": {
+  "image": "",
+  "icon": 0,
+  "scale": 0.75,
+  "chain": "#c9ccd6"
+ },
+ "triggersEvents": true,
+ "pulls": true,
+ "pullSpeedPx": 9
+}

@@ -1,0 +1,123 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.mordisco",
+ "owner": "enemy",
+ "note": "Enemigos de prueba (rápido, volador): un mordisco corto, con poco aviso y poca recuperación.",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 12,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 5,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -14,
+      "width": 28,
+      "height": 22
+     }
+    ],
+    "advancePx": 12
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 5,
+    "hitboxes": [
+     {
+      "x": -28,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 12
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 5,
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 12
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 5,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -44,
+      "width": 28,
+      "height": 20
+     }
+    ],
+    "advancePx": 12
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "hitboxes": []
+   }
+  ]
+ }
+}

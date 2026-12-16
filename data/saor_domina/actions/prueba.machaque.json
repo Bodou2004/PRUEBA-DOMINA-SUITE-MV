@@ -1,0 +1,159 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.machaque",
+ "owner": "enemy",
+ "note": "Enemigo de prueba «pesado» y jefe: carga mucho tiempo (aviso largo, columna 1 del personaje), golpea delante (columna 3) con una caja del tamaño de su brazo y tarda en recuperarse: esa recuperación es su momento débil.",
+ "damage": {
+  "databaseSkillId": 15
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 6,
+   "hitstunTicks": 24,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 28,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -24,
+      "y": -8,
+      "width": 48,
+      "height": 40
+     }
+    ],
+    "visual": {
+     "animationId": 1,
+     "scale": 0.6
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 40,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 28,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -50,
+      "y": -46,
+      "width": 44,
+      "height": 42
+     }
+    ],
+    "visual": {
+     "animationId": 1,
+     "scale": 0.6
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 40,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 28,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": 6,
+      "y": -46,
+      "width": 44,
+      "height": 42
+     }
+    ],
+    "visual": {
+     "animationId": 1,
+     "scale": 0.6
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 40,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 28,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -24,
+      "y": -70,
+      "width": 48,
+      "height": 36
+     }
+    ],
+    "visual": {
+     "animationId": 1,
+     "scale": 0.6
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 40,
+    "hitboxes": []
+   }
+  ]
+ }
+}

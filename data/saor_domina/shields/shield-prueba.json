@@ -1,0 +1,70 @@
+{
+ "schema": "saor.domina.shield",
+ "schemaVersion": 1,
+ "id": "shield-prueba",
+ "name": "Escudo prueba",
+ "appliesTo": {
+  "databaseArmorIds": [
+   1
+  ]
+ },
+ "guard": {
+  "block": "full",
+  "speedScale": 0.5,
+  "knockbackScale": 0.3,
+  "arcDeg": 180
+ },
+ "visual": {
+  "image": "img/saor_domina/shields/ESC-PRUEBA-INGAME.png",
+  "cells": {
+   "down": {
+    "x": 0,
+    "y": 0,
+    "width": 48,
+    "height": 72
+   },
+   "left": {
+    "x": 0,
+    "y": 72,
+    "width": 48,
+    "height": 72
+   },
+   "right": {
+    "x": 48,
+    "y": 72,
+    "width": 48,
+    "height": 72
+   },
+   "up": {
+    "x": 48,
+    "y": 0,
+    "width": 48,
+    "height": 72
+   }
+  },
+  "offset": {
+   "down": {
+    "x": 1,
+    "y": -38
+   },
+   "left": {
+    "x": 0,
+    "y": -41
+   },
+   "right": {
+    "x": -2,
+    "y": -40
+   },
+   "up": {
+    "x": 3,
+    "y": -37
+   }
+  },
+  "renderOrder": {
+   "down": "front",
+   "left": "front",
+   "right": "front",
+   "up": "behind"
+  }
+ }
+}

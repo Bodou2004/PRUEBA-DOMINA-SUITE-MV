@@ -1,0 +1,38 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.emboscada",
+ "note": "Prueba 7 · emboscada: escondido (no se ve, no se le puede golpear, no hace daño) hasta que te acercas a 96 px. Sale, te pega, se mueve a tu alrededor sin ir recto y hace daño si lo tocas; a los 300 ticks fuera se esconde otra vez, y no vuelve a salir antes de 120.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 6
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "erratic",
+  "aggroPx": 260,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 2.2,
+  "cooldownTicks": 70,
+  "ambushPx": 96,
+  "surfaceTicks": 300,
+  "hideTicks": 120,
+  "wanderTicks": 30
+ },
+ "contact": true
+}

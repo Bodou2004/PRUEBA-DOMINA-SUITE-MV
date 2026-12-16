@@ -1,0 +1,35 @@
+{
+ "schema": "saor.domina.object",
+ "schemaVersion": 1,
+ "id": "bomb",
+ "name": "Bomba",
+ "note": "La bomba del objeto especial «Bombas»: sale ya alzada sobre la cabeza (T o U). Atacar o la misma tecla la lanza (cae y se queda: «lands»), Interactuar la deja en el suelo, y se vuelve a levantar con Interactuar. Explota al acabar su mecha (mv/tools), esté donde esté.",
+ "collider": {
+  "x": -11,
+  "y": -14,
+  "width": 22,
+  "height": 14
+ },
+ "carry": {
+  "heightPx": 50
+ },
+ "modes": [
+  "throw",
+  "place"
+ ],
+ "throw": {
+  "distancePx": 144,
+  "speedPx": 7,
+  "arcPx": 26,
+  "hitbox": {
+   "x": -12,
+   "y": -26,
+   "width": 24,
+   "height": 26
+  }
+ },
+ "lands": true,
+ "breakAnimationId": 0,
+ "breakAnimationScale": 0.2,
+ "loot": []
+}

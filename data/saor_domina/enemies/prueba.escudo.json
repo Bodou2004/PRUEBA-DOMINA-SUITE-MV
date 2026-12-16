@@ -1,0 +1,61 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.escudo",
+ "note": "Prueba 10 · escudo: lleva el «Escudo prueba» de los jugadores, a la vista (colócalo en F7, en su ficha). Para los golpes que le llegan de frente (120°) y gira despacio (turnTicks): hay que rodearlo o pegarle en su recuperación. Lo que el escudo no para (una explosión) le da igual.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 2
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 240,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.2,
+  "cooldownTicks": 80,
+  "turnTicks": 40
+ },
+ "guard": {
+  "block": "full",
+  "arcDeg": 120,
+  "knockbackScale": 0.5,
+  "shield": "shield-prueba",
+  "offset": {
+   "down": {
+    "x": 6,
+    "y": -30
+   },
+   "left": {
+    "x": -8,
+    "y": -32
+   },
+   "right": {
+    "x": 8,
+    "y": -32
+   },
+   "up": {
+    "x": -6,
+    "y": -30
+   }
+  },
+  "renderOrder": {
+   "up": "behind"
+  }
+ }
+}

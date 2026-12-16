@@ -1,0 +1,137 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.explosion",
+ "owner": "enemy",
+ "note": "Enemigo de prueba «suicida»: enciende la mecha (aviso rojo que parpadea cada vez más rápido, se hincha y marca en el suelo el óvalo de la explosión, con un reloj que crece hasta el borde) y explota justo en ese óvalo; el escudo no la para. Al acabar, el enemigo desaparece (selfDestruct).",
+ "damage": {
+  "databaseSkillId": 15
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 6,
+   "hitstunTicks": 20,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 26,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -72,
+      "y": -80,
+      "width": 144,
+      "height": 120,
+      "round": true
+     }
+    ],
+    "blast": {
+     "animationId": 109
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 1,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 26,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -72,
+      "y": -80,
+      "width": 144,
+      "height": 120,
+      "round": true
+     }
+    ],
+    "blast": {
+     "animationId": 109
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 1,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 26,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -72,
+      "y": -80,
+      "width": 144,
+      "height": 120,
+      "round": true
+     }
+    ],
+    "blast": {
+     "animationId": 109
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 1,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 26,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -72,
+      "y": -80,
+      "width": 144,
+      "height": 120,
+      "round": true
+     }
+    ],
+    "blast": {
+     "animationId": 109
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 1,
+    "hitboxes": []
+   }
+  ]
+ },
+ "unblockable": true,
+ "zone": true
+}

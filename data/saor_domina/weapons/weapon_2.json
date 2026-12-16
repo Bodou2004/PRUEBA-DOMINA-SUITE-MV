@@ -1,0 +1,54 @@
+{
+ "schema": "saor.domina.weapon",
+ "schemaVersion": 1,
+ "id": "weapon_2",
+ "name": "Espada Normal",
+ "appliesTo": {
+  "databaseWeaponIds": [
+   2
+  ]
+ },
+ "visual": {
+  "image": "img/saor_domina/weapons/espada-normal.png",
+  "source": {
+   "origin": "SAOR-POE-BOOK/img/weapons/Untitlesorddd.png",
+   "sha256": "5e1f4034e8d0a352ddbbc28d2e0461f7a800eb5617db1afd10769b3f9e8f3298",
+   "width": 11,
+   "height": 51
+  },
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "width": 22,
+   "height": 60
+  },
+  "pivot": {
+   "x": 11,
+   "y": 51,
+   "note": "centre of grip pixel (5,44); grip spans y38-50"
+  },
+  "tip": {
+   "x": 5.5,
+   "y": 0.5
+  },
+  "guard": {
+   "y": 37
+  },
+  "neutralRotationDeg": 0,
+  "neutralMeaning": "image as drawn: tip towards -Y; positive rotation is clockwise (PIXI, Y down)",
+  "smooth": false
+ },
+ "actionSet": {
+  "attack": "sword.attack"
+ },
+ "effects": {
+  "attack": {
+   "se": {
+    "name": "Sword1",
+    "volume": 80,
+    "pitch": 100
+   },
+   "gapTicks": 22
+  }
+ }
+}

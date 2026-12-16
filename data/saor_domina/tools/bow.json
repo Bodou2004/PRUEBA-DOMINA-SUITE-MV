@@ -1,0 +1,53 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "bow",
+ "name": "Arco",
+ "type": "bow",
+ "note": "Objeto especial: un arma especial de la base de datos con <SAOR Objeto: bow> en su nota. Cada disparo gasta una Flecha (objeto 11); sin flechas no dispara. El ataque del arco cuenta en la fórmula de su habilidad. El arco se dibuja sobre el personaje (un bloque de 3 x 4 celdas como una caminata) y la flecha sale en el fotograma marcado «spawn».",
+ "action": "player.bow",
+ "effect": "bow.arrow",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "cooldownTicks": 10,
+ "overlay": {
+  "image": "img/saor_domina/Objects/BOW_arco-prueba.png",
+  "cellWidth": 48,
+  "cellHeight": 72,
+  "offset": {
+   "down": {
+    "x": 0,
+    "y": 0
+   },
+   "left": {
+    "x": 0,
+    "y": 0
+   },
+   "right": {
+    "x": 0,
+    "y": 0
+   },
+   "up": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  "renderOrder": {
+   "down": "front",
+   "left": "front",
+   "right": "front",
+   "up": "behind"
+  }
+ },
+ "projectile": {
+  "image": "",
+  "lineLengthPx": 22,
+  "lineColor": "#e8dcc0"
+ },
+ "triggersEvents": true,
+ "pulls": false,
+ "ammo": {
+  "databaseItemId": 11
+ }
+}

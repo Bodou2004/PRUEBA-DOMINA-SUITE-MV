@@ -1,0 +1,10 @@
+{
+ "schema": "saor.domina.weapontype",
+ "schemaVersion": 1,
+ "id": "boomerang",
+ "name": "Boomerang",
+ "behavior": "boomerang",
+ "from": "boomerang",
+ "mvType": 7,
+ "note": "Objeto especial: va en la tecla T o U, sale en la dirección que mantengas, congela y vuelve. Uno nuevo copia el objeto especial «boomerang»."
+}

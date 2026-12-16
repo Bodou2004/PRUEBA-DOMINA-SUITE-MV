@@ -1,0 +1,124 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "limo.tackle",
+ "owner": "enemy",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Slime lunge. MV charset has no attack frames: startup is a red telegraph, active moves forward 24 px with a body hitbox.",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 14,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "advancePx": 24,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -14,
+      "width": 28,
+      "height": 22
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "advancePx": 24,
+    "hitboxes": [
+     {
+      "x": -28,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "advancePx": 24,
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "advancePx": 24,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -44,
+      "width": 28,
+      "height": 20
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ]
+ }
+}

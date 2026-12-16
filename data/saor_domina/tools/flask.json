@@ -1,0 +1,19 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "flask",
+ "name": "Frasco",
+ "type": "flask",
+ "note": "Objeto especial: un OBJETO de la base de datos («Frasco vacío», el 13) con <SAOR Objeto: flask> en su nota, que es a la vez lo que se llena. Delante de un evento con «SAOR fuente <objeto> [cantidad]» (o del agua, con waterItemId) cambia frascos vacíos por ese objeto. Un objeto con <SAOR Frasco: 13> devuelve el frasco vacío al usarlo.",
+ "action": "player.flask",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "cooldownTicks": 10,
+ "waterItemId": 14,
+ "triggersEvents": false,
+ "pulls": false,
+ "ammo": {
+  "databaseItemId": 13
+ }
+}

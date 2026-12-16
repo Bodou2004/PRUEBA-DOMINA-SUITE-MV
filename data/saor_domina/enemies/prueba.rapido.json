@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.rapido",
+ "note": "Prueba 2 · rápido: lo mismo, muy veloz, con poca vida y ataques seguidos. Para ver que el movimiento y las colisiones aguantan a alguien agresivo.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 4
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.mordisco"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 288,
+  "attackRangePx": 40,
+  "alignPx": 18,
+  "speedPx": 3.2,
+  "cooldownTicks": 30
+ }
+}

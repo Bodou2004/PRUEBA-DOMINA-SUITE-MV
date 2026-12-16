@@ -1,0 +1,12 @@
+[
+null,
+{"id":1,"battlerName":"BORO","characterIndex":0,"characterName":"DOMINA_Boro","classId":1,"equips":[3,1],"faceIndex":4,"faceName":"Protagonist","traits":[{"code":51,"dataId":1,"value":1},{"code":51,"dataId":2,"value":1},{"code":52,"dataId":1,"value":1}],"initialLevel":1,"maxLevel":1,"name":"Boro","nickname":"","note":"<Companion Al salir: Te toca. | Voy detrás de ti.>","profile":""},
+{"id":2,"battlerName":"arex","characterIndex":0,"characterName":"DOMINA_AREX","classId":1,"equips":[0],"faceIndex":0,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Arex","nickname":"","note":"<Companion Al salir: Todo tuyo. | Cúbreme un rato.>","profile":""},
+{"id":3,"battlerName":"FLEUR","characterIndex":0,"characterName":"DOMINA_FLEUR","classId":1,"equips":[3],"faceIndex":1,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Fleur","nickname":"","note":"<Companion Al salir: Sigue tú. | Yo miro por dónde vamos.>","profile":""},
+{"id":4,"battlerName":"LYSMA","characterIndex":0,"characterName":"DOMINA_lysma","classId":1,"equips":[3,1],"faceIndex":5,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Lysma","nickname":"","note":"<Companion Al salir: Adelante. | Cuenta conmigo.>","profile":""},
+{"id":5,"battlerName":"MARTIN","characterIndex":5,"characterName":"personajes-rot70","classId":1,"equips":[3],"faceIndex":6,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Martín","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"MBAZREN","characterIndex":4,"characterName":"personajes-rot70","classId":1,"equips":[3],"faceIndex":7,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Mbazren","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"ELSRYN","characterIndex":1,"characterName":"personajes-82x82rot70","classId":1,"equips":[3],"faceIndex":2,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Elsryn","nickname":"","note":"","profile":""},
+{"id":8,"battlerName":"LIYUE","characterIndex":7,"characterName":"personajes-rot70","classId":1,"equips":[3],"faceIndex":3,"faceName":"Protagonist","traits":[],"initialLevel":1,"maxLevel":1,"name":"Liyue","nickname":"","note":"","profile":""},
+{"id":9,"battlerName":"","characterIndex":1,"characterName":"npcs1","classId":1,"equips":[0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":1,"name":"CURSOR PARA MENUS","nickname":"","note":"","profile":""}
+]

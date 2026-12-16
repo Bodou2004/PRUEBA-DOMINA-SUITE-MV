@@ -1,0 +1,85 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "whirl",
+ "sealed": true,
+ "menuTags": [
+  "Aura",
+  "Viento"
+ ],
+ "name": "Torbellino",
+ "note": "Un remolino de viento acompaña a quien lo lanza unos segundos: cuatro bolas giran a su alrededor y golpean cada poco a lo que se acerque, empujándolo hacia fuera.",
+ "cast": "player.cast",
+ "type": "nova",
+ "cooldownTicks": 240,
+ "followCaster": true,
+ "multiHitTicks": 20,
+ "spawn": {
+  "x": 0,
+  "y": 0
+ },
+ "heightPx": 20,
+ "visual": {
+  "animationId": 0,
+  "scale": 0.5,
+  "radius": 0,
+  "color": "#ff0000"
+ },
+ "orbit": {
+  "count": 3,
+  "turnTicks": 38,
+  "heightPx": 25,
+  "radiusX": 32,
+  "radiusY": 20,
+  "size": 5,
+  "color": "#a5d8ff",
+  "sprite": {
+   "cellWidth": 51,
+   "cellHeight": 52,
+   "frames": [
+    0
+   ],
+   "ticksPerFrame": 6,
+   "scale": 0.7,
+   "image": "img/saor_domina/effects/barril.png"
+  }
+ },
+ "reactions": {
+  "onHit": {
+   "hitstunTicks": 8,
+   "knockbackPx": 80,
+   "hitstopTicks": 0,
+   "outward": true
+  }
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "hitboxes": [],
+    "visual": {
+     "animationId": 91,
+     "scale": 0.3
+    },
+    "se": {
+     "name": "Magic3",
+     "volume": 80,
+     "pitch": 120
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 150,
+    "hitboxes": [
+     {
+      "x": -52,
+      "y": -64,
+      "width": 104,
+      "height": 80
+     }
+    ]
+   }
+  ]
+ }
+}

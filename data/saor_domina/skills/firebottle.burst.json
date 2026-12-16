@@ -1,0 +1,56 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "firebottle.burst",
+ "sealed": true,
+ "name": "Botella de fuego (estallido)",
+ "note": "Donde se rompe la botella de fuego: un estallido de llamas en un óvalo que hace daño y activa los eventos con «SAOR mecanismo bottle».",
+ "tool": true,
+ "cast": "player.bottle",
+ "type": "nova",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 0,
+  "y": 0
+ },
+ "heightPx": 0,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 8,
+    "hitboxes": [
+     {
+      "x": -52,
+      "y": -50,
+      "width": 104,
+      "height": 80,
+      "round": true
+     }
+    ],
+    "blast": {
+     "animationId": 69
+    },
+    "se": {
+     "name": "Fire1",
+     "volume": 85,
+     "pitch": 100
+    }
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.2,
+  "color": "#ff5a1f",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 16,
+   "knockbackPx": 60,
+   "outward": true
+  }
+ }
+}

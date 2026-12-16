@@ -1,0 +1,234 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "unarmed.punch.left",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Sin arma, segundo golpe: mano izquierda (bloque 20). Empuja poco (8 px). A tiempo sigue la patada derecha; tras una pausa, la patada izquierda (grafo de golpes de «Sin arma», 0.85.0). Aturde 22 ticks.",
+ "input": "attack",
+ "damage": {
+  "attack": true
+ },
+ "costPolicy": {
+  "mode": "none",
+  "reason": "golpe sin arma: no cuesta nada"
+ },
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "move"
+   ]
+  },
+  {
+   "from": "startup",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  },
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  }
+ ],
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 22,
+   "knockbackPx": 8
+  }
+ },
+ "movement": 20,
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b20.down.p2",
+    "hitboxes": [
+     {
+      "x": -33,
+      "y": -10,
+      "width": 67,
+      "height": 50
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.down.p1",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b20.left.p2",
+    "hitboxes": [
+     {
+      "x": -44,
+      "y": -72,
+      "width": 34,
+      "height": 73
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.left.p1",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b20.right.p2",
+    "hitboxes": [
+     {
+      "x": 10,
+      "y": -72,
+      "width": 34,
+      "height": 73
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.right.p1",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b20.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b20.up.p2",
+    "hitboxes": [
+     {
+      "x": -34,
+      "y": -86,
+      "width": 67,
+      "height": 50
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b20.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b15.up.p1",
+    "hitboxes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.embestida",
+ "owner": "enemy",
+ "note": "Enemigo de prueba «embestida» y jefe: apunta al jugador mientras se prepara (aviso en rojo) y cruza 216 px hacia donde estaba, en cualquier dirección (aimed); si una pared lo para, queda aturdido 90 ticks (bonkTicks).",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 16,
+   "knockbackPx": 80,
+   "shakeTicks": 12,
+   "shakePower": 4
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 24,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -14,
+      "width": 28,
+      "height": 22
+     }
+    ],
+    "advancePx": 216,
+    "visual": {
+     "animationId": 39,
+     "scale": 0.4
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 24,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 24,
+    "hitboxes": [
+     {
+      "x": -28,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 216,
+    "visual": {
+     "animationId": 39,
+     "scale": 0.4
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 24,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 24,
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 216,
+    "visual": {
+     "animationId": 39,
+     "scale": 0.4
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 24,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": [],
+    "pose": {
+     "pattern": 0
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 24,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -44,
+      "width": 28,
+      "height": 20
+     }
+    ],
+    "advancePx": 216,
+    "visual": {
+     "animationId": 39,
+     "scale": 0.4
+    },
+    "pose": {
+     "pattern": 2
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 24,
+    "hitboxes": []
+   }
+  ]
+ },
+ "bonkTicks": 90,
+ "aimed": true
+}

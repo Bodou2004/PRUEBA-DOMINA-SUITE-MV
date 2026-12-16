@@ -1,0 +1,40 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.invocador",
+ "note": "Prueba 12 · invocador: guarda la distancia y llama murciélagos (prueba.volador), 3 a la vez como mucho. Si muere, se van con él; los llamados no dan botín.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 3
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.invocar"
+ },
+ "brain": {
+  "type": "ranged",
+  "aggroPx": 300,
+  "attackRangePx": 280,
+  "alignPx": 0,
+  "speedPx": 1,
+  "cooldownTicks": 200,
+  "minPx": 140
+ },
+ "summon": {
+  "enemy": "prueba.volador",
+  "max": 3,
+  "animationId": 101,
+  "scale": 0.4
+ }
+}

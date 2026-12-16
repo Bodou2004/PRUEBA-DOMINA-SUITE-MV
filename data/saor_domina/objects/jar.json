@@ -1,0 +1,52 @@
+{
+ "schema": "saor.domina.object",
+ "schemaVersion": 1,
+ "id": "jar",
+ "name": "Jarrón",
+ "note": "Evento con la línea de comando «SAOR levantable jar» en su página (o la nota <SAOR Liftable: jar>). Se levanta con Interactuar, se lanza con Atacar y se deja en el suelo con Interactuar; se rompe al chocar y suelta su contenido.",
+ "collider": {
+  "x": -15,
+  "y": -16,
+  "width": 30,
+  "height": 16
+ },
+ "carry": {
+  "heightPx": 56
+ },
+ "modes": [
+  "throw",
+  "place"
+ ],
+ "throw": {
+  "distancePx": 168,
+  "speedPx": 10,
+  "arcPx": 14,
+  "hitbox": {
+   "x": -16,
+   "y": -30,
+   "width": 32,
+   "height": 30
+  },
+  "damage": {
+   "databaseSkillId": 1
+  },
+  "reactions": {
+   "onHit": {
+    "hitstopTicks": 3,
+    "hitstunTicks": 12,
+    "knockbackPx": 80
+   }
+  }
+ },
+ "breakAnimationId": 1,
+ "breakAnimationScale": 0.2,
+ "loot": [
+  {
+   "kind": "item",
+   "id": 1,
+   "chance": 25,
+   "min": 1,
+   "max": 1
+  }
+ ]
+}

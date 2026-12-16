@@ -1,0 +1,83 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "prueba.condicion",
+ "sealed": false,
+ "menuTags": [
+  "Prueba",
+  "Fuego"
+ ],
+ "name": "Prueba: Estallido con vida",
+ "note": "Ejemplo de PERPLO_SKILLS_CORE: solo sale con la mitad de la vida o más (<Custom Requirement>).",
+ "cast": "player.cast",
+ "type": "nova",
+ "cooldownTicks": 180,
+ "spawn": {
+  "x": 0,
+  "y": 0
+ },
+ "heightPx": 30,
+ "unblockable": true,
+ "timeline": {
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 60,
+    "hitboxes": [],
+    "visual": {
+     "animationId": 107,
+     "scale": 0.2
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": -408,
+      "y": -312,
+      "width": 816,
+      "height": 624
+     }
+    ],
+    "visual": {
+     "animationId": 109,
+     "scale": 0.25
+    },
+    "se": {
+     "name": "Explosion2",
+     "volume": 90,
+     "pitch": 100
+    },
+    "shake": {
+     "power": 7,
+     "speed": 9,
+     "ticks": 30
+    }
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.2,
+  "color": "#ffb347",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 16,
+   "knockbackPx": 80,
+   "outward": true
+  }
+ },
+ "freeze": {
+  "tone": [
+   119,
+   -34,
+   -34,
+   0
+  ],
+  "fadeTicks": 10
+ }
+}

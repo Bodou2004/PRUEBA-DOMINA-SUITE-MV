@@ -1,0 +1,1080 @@
+{
+ "schema": "saor.domina.actorVisual",
+ "schemaVersion": 1,
+ "id": "boro",
+ "databaseActorId": 1,
+ "sheet": "boro.sheet",
+ "collider": {
+  "shape": "capsule",
+  "x": -17,
+  "y": -47,
+  "width": 34,
+  "height": 48,
+  "tuning": "PROVISIONAL"
+ },
+ "hurtbox": {
+  "shape": "rect",
+  "x": -15,
+  "y": -28,
+  "width": 30,
+  "height": 28,
+  "tuning": "PROVISIONAL"
+ },
+ "facing": {
+  "directions": [
+   "down",
+   "left",
+   "right",
+   "up"
+  ],
+  "movementDirections": 8,
+  "diagonalPolicy": "lastCardinalPressed",
+  "simultaneousPolicy": "horizontalWins"
+ },
+ "clips": {
+  "idle": {
+   "status": "CONFIRMED",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b15.down.p0",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.down.p1",
+      "ticks": 14
+     },
+     {
+      "frame": "boro.b15.down.p2",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.down.p1",
+      "ticks": 14
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b15.left.p0",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.left.p1",
+      "ticks": 14
+     },
+     {
+      "frame": "boro.b15.left.p2",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.left.p1",
+      "ticks": 14
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b15.right.p0",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.right.p1",
+      "ticks": 14
+     },
+     {
+      "frame": "boro.b15.right.p2",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.right.p1",
+      "ticks": 14
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b15.up.p0",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.up.p1",
+      "ticks": 14
+     },
+     {
+      "frame": "boro.b15.up.p2",
+      "ticks": 18
+     },
+     {
+      "frame": "boro.b15.up.p1",
+      "ticks": 14
+     }
+    ]
+   }
+  },
+  "walk": {
+   "status": "CONFIRMED",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b0.down.p0",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.down.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b0.down.p2",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.down.p1",
+      "ticks": 12
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b0.left.p0",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.left.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b0.left.p2",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.left.p1",
+      "ticks": 12
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b0.right.p0",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.right.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b0.right.p2",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.right.p1",
+      "ticks": 12
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b0.up.p0",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.up.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b0.up.p2",
+      "ticks": 12,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b0.up.p1",
+      "ticks": 12
+     }
+    ]
+   }
+  },
+  "carryIdle": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b4.down.p1",
+      "ticks": 60
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b4.left.p1",
+      "ticks": 60
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b4.right.p1",
+      "ticks": 60
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b4.up.p1",
+      "ticks": 60
+     }
+    ]
+   }
+  },
+  "carryWalk": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b4.down.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.down.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.down.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.down.p1",
+      "ticks": 9
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b4.left.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.left.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.left.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.left.p1",
+      "ticks": 9
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b4.right.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.right.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.right.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.right.p1",
+      "ticks": 9
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b4.up.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.up.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.up.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b4.up.p1",
+      "ticks": 9
+     }
+    ]
+   }
+  },
+  "chargeIdle": {
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b5.down.p1",
+      "ticks": 60
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b5.left.p1",
+      "ticks": 60
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b5.right.p1",
+      "ticks": 60
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b5.up.p1",
+      "ticks": 60
+     }
+    ]
+   }
+  },
+  "chargeWalk": {
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b5.down.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.down.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.down.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.down.p1",
+      "ticks": 9
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b5.left.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.left.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.left.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.left.p1",
+      "ticks": 9
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b5.right.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.right.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.right.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.right.p1",
+      "ticks": 9
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b5.up.p0",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.up.p1",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.up.p2",
+      "ticks": 9
+     },
+     {
+      "frame": "boro.b5.up.p1",
+      "ticks": 9
+     }
+    ]
+   }
+  },
+  "guardIdle": {
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b6.down.p1",
+      "ticks": 60
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b6.left.p1",
+      "ticks": 60
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b6.right.p1",
+      "ticks": 60
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b6.up.p1",
+      "ticks": 60
+     }
+    ]
+   }
+  },
+  "guardWalk": {
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b6.down.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.down.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.down.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.down.p1",
+      "ticks": 12
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b6.left.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.left.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.left.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.left.p1",
+      "ticks": 12
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b6.right.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.right.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.right.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.right.p1",
+      "ticks": 12
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b6.up.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.up.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.up.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b6.up.p1",
+      "ticks": 12
+     }
+    ]
+   }
+  },
+  "push": {
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b8.down.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.down.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.down.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.down.p1",
+      "ticks": 12
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b8.left.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.left.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.left.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.left.p1",
+      "ticks": 12
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b8.right.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.right.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.right.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.right.p1",
+      "ticks": 12
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b8.up.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.up.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.up.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b8.up.p1",
+      "ticks": 12
+     }
+    ]
+   }
+  },
+  "hurt": {
+   "loop": false,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b9.down.p0",
+      "ticks": 4
+     },
+     {
+      "frame": "boro.b9.down.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b9.down.p2",
+      "ticks": 20
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b9.left.p0",
+      "ticks": 4
+     },
+     {
+      "frame": "boro.b9.left.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b9.left.p2",
+      "ticks": 20
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b9.right.p0",
+      "ticks": 4
+     },
+     {
+      "frame": "boro.b9.right.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b9.right.p2",
+      "ticks": 20
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b9.up.p0",
+      "ticks": 4
+     },
+     {
+      "frame": "boro.b9.up.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b9.up.p2",
+      "ticks": 20
+     }
+    ]
+   }
+  },
+  "death": {
+   "loop": false,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b10.down.p0",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.down.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.down.p2",
+      "ticks": 30
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b10.left.p0",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.left.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.left.p2",
+      "ticks": 30
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b10.right.p0",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.right.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.right.p2",
+      "ticks": 30
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b10.up.p0",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.up.p1",
+      "ticks": 8
+     },
+     {
+      "frame": "boro.b10.up.p2",
+      "ticks": 30
+     }
+    ]
+   }
+  },
+  "run": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b14.down.p0",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.down.p1",
+      "ticks": 7
+     },
+     {
+      "frame": "boro.b14.down.p2",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.down.p1",
+      "ticks": 7
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b14.left.p0",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.left.p1",
+      "ticks": 7
+     },
+     {
+      "frame": "boro.b14.left.p2",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.left.p1",
+      "ticks": 7
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b14.right.p0",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.right.p1",
+      "ticks": 7
+     },
+     {
+      "frame": "boro.b14.right.p2",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.right.p1",
+      "ticks": 7
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b14.up.p0",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.up.p1",
+      "ticks": 7
+     },
+     {
+      "frame": "boro.b14.up.p2",
+      "ticks": 7,
+      "events": [
+       "footstep"
+      ]
+     },
+     {
+      "frame": "boro.b14.up.p1",
+      "ticks": 7
+     }
+    ]
+   }
+  },
+  "swim": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b18.down.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.down.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.down.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.down.p1",
+      "ticks": 12
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b18.left.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.left.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.left.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.left.p1",
+      "ticks": 12
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b18.right.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.right.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.right.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.right.p1",
+      "ticks": 12
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b18.up.p0",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.up.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.up.p2",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b18.up.p1",
+      "ticks": 12
+     }
+    ]
+   }
+  },
+  "climb": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b17.down.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.down.p1",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.down.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.down.p1",
+      "ticks": 10
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b17.left.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.left.p1",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.left.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.left.p1",
+      "ticks": 10
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b17.right.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.right.p1",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.right.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.right.p1",
+      "ticks": 10
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b17.up.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.up.p1",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.up.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b17.up.p1",
+      "ticks": 10
+     }
+    ]
+   }
+  },
+  "celebrate": {
+   "status": "PENDING_CONFIRMATION",
+   "loop": true,
+   "frames": {
+    "down": [
+     {
+      "frame": "boro.b23.down.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.down.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b23.down.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.down.p1",
+      "ticks": 12
+     }
+    ],
+    "left": [
+     {
+      "frame": "boro.b23.left.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.left.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b23.left.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.left.p1",
+      "ticks": 12
+     }
+    ],
+    "right": [
+     {
+      "frame": "boro.b23.right.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.right.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b23.right.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.right.p1",
+      "ticks": 12
+     }
+    ],
+    "up": [
+     {
+      "frame": "boro.b23.up.p0",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.up.p1",
+      "ticks": 12
+     },
+     {
+      "frame": "boro.b23.up.p2",
+      "ticks": 10
+     },
+     {
+      "frame": "boro.b23.up.p1",
+      "ticks": 12
+     }
+    ]
+   }
+  }
+ },
+ "onHurt": {
+  "invulnerableTicks": 45
+ },
+ "onDeath": {
+  "redTicks": 24,
+  "darkTicks": 40,
+  "holdTicks": 30,
+  "redPercent": 40
+ }
+}

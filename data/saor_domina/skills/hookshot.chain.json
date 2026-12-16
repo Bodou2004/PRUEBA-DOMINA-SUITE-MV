@@ -1,0 +1,63 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "hookshot.chain",
+ "sealed": true,
+ "name": "Cadena del gancho",
+ "note": "Lo que vuela del gancho (objeto especial): recto y rápido, con la cadena hasta las manos. Si toca un evento con «SAOR enganche» se queda ahí y te lleva hasta él (por encima de los agujeros); si toca un enemigo lo aturde un momento (no hace daño); si no, vuelve.",
+ "tool": true,
+ "cast": "player.hookshot",
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 16,
+  "y": 0
+ },
+ "heightPx": 26,
+ "speedPx": 12,
+ "distancePx": 288,
+ "pierceMax": 0,
+ "returns": true,
+ "homing": true,
+ "returnSpeedPx": 14,
+ "catchPx": 20,
+ "wallReturns": true,
+ "bounceSpeedPx": 14,
+ "harmless": true,
+ "freezeTicks": 45,
+ "collider": {
+  "x": -4,
+  "y": -30,
+  "width": 8,
+  "height": 8
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -10,
+      "y": -36,
+      "width": 20,
+      "height": 20
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#c9ccd6",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 2,
+   "hitstunTicks": 14,
+   "knockbackPx": 0
+  }
+ }
+}

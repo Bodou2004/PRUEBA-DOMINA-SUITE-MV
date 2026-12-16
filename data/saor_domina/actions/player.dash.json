@@ -1,0 +1,110 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.dash",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Dash (movimiento de la casilla Esquiva, Mayús): sale disparado hacia delante, más rápido y lejos que rodar; atraviesa a los enemigos sin recibir daño y deja una estela de copias. Bloque 13 de la hoja.",
+ "movement": 12,
+ "intangible": true,
+ "ghost": true,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.down.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.down.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.down.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.left.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.left.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.left.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.right.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.right.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.right.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.up.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.up.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.up.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,3856 @@
+{
+ "schema": "perplo.hud",
+ "version": 1,
+ "pieces": [
+  {
+   "id": 1,
+   "type": "shape",
+   "name": "Fondo",
+   "x": 9,
+   "y": 10,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 204,
+    "height": 96,
+    "fill": "vertical",
+    "color1": "#1c2230",
+    "opacity1": 100,
+    "color2": "#0e1118",
+    "opacity2": 230,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 1,
+     "loop": true,
+     "min": 1,
+     "max": 3
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 3,
+   "type": "text",
+   "name": "Nombre",
+   "x": 16,
+   "y": 10,
+   "layer": 1,
+   "condition": "",
+   "props": {
+    "value": "${$gameParty.leader().name()}",
+    "font": "GameFont",
+    "size": 22,
+    "width": 188,
+    "align": "left",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 160
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 4,
+   "type": "gauge",
+   "name": "PV",
+   "x": 16,
+   "y": 44,
+   "layer": 1,
+   "condition": "",
+   "props": {
+    "value": "$gameParty.leader().hp",
+    "max": "$gameParty.leader().mhp",
+    "width": 188,
+    "height": 14,
+    "direction": "right",
+    "color1": "#c92a2a",
+    "color2": "#ff6b6b",
+    "back": "#2a0f12",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 5,
+   "type": "text",
+   "name": "PV · texto",
+   "x": 20,
+   "y": 38,
+   "layer": 2,
+   "condition": "",
+   "props": {
+    "value": "${TextManager.hpA} ${$gameParty.leader().hp} / ${$gameParty.leader().mhp}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 180,
+    "align": "left",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 6,
+   "type": "gauge",
+   "name": "PM",
+   "x": 16,
+   "y": 68,
+   "layer": 1,
+   "condition": "",
+   "props": {
+    "value": "$gameParty.leader().mp",
+    "max": "$gameParty.leader().mmp",
+    "width": 188,
+    "height": 14,
+    "direction": "right",
+    "color1": "#1864ab",
+    "color2": "#4dabf7",
+    "back": "#0b1a2a",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 64,
+   "type": "gauge",
+   "name": "Aguante",
+   "x": 16,
+   "y": 88,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stamina && SAOR.DOMINA.API.stamina().on && !SAOR.DOMINA.API.stamina().tired",
+   "props": {
+    "value": "SAOR.DOMINA.API.stamina().value",
+    "max": "SAOR.DOMINA.API.stamina().max",
+    "width": 188,
+    "height": 8,
+    "direction": "right",
+    "color1": "#2b8a3e",
+    "color2": "#8ce99a",
+    "back": "#13210f",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 65,
+   "type": "gauge",
+   "name": "Aguante · agotado",
+   "x": 16,
+   "y": 88,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stamina && SAOR.DOMINA.API.stamina().on && SAOR.DOMINA.API.stamina().tired",
+   "props": {
+    "value": "SAOR.DOMINA.API.stamina().value",
+    "max": "SAOR.DOMINA.API.stamina().max",
+    "width": 188,
+    "height": 8,
+    "direction": "right",
+    "color1": "#c92a2a",
+    "color2": "#ff8787",
+    "back": "#5c1616",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 7,
+   "type": "text",
+   "name": "PM · texto",
+   "x": 18,
+   "y": 64,
+   "layer": 2,
+   "condition": "",
+   "props": {
+    "value": "${TextManager.mpA} ${$gameParty.leader().mp} / ${$gameParty.leader().mmp}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 180,
+    "align": "left",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 8,
+   "type": "shape",
+   "name": "Tecla 1 · hueco",
+   "x": 592,
+   "y": 8,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 48,
+    "height": 48,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "name": "Tecla 1 · icono",
+   "x": 596,
+   "y": 12,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(1).iconIndex",
+    "scale": 1.25,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 10,
+   "type": "gauge",
+   "name": "Tecla 1 · espera",
+   "x": 594,
+   "y": 10,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(1).wait",
+    "max": "1",
+    "width": 44,
+    "height": 44,
+    "direction": "up",
+    "color1": "#000000",
+    "color2": "#000000",
+    "back": "",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 170,
+    "motion": "none",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 11,
+   "type": "text",
+   "name": "Tecla 1 · tecla",
+   "x": 592,
+   "y": 57,
+   "layer": 3,
+   "condition": "!(window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(1) > 0)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellKey(1)}",
+    "font": "GameFont",
+    "size": 16,
+    "width": 48,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 56,
+   "type": "icon",
+   "name": "Tecla 1 · icono de la tecla",
+   "x": 604,
+   "y": 57,
+   "layer": 3,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(1) > 0",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellKeyIcon(1)",
+    "scale": 0.75,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 12,
+   "type": "shape",
+   "name": "Tecla 2 · hueco",
+   "x": 648,
+   "y": 8,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 48,
+    "height": 48,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "name": "Tecla 2 · icono",
+   "x": 652,
+   "y": 12,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(2).iconIndex",
+    "scale": 1.25,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 14,
+   "type": "gauge",
+   "name": "Tecla 2 · espera",
+   "x": 650,
+   "y": 10,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(2).wait",
+    "max": "1",
+    "width": 44,
+    "height": 44,
+    "direction": "up",
+    "color1": "#000000",
+    "color2": "#000000",
+    "back": "",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 170,
+    "motion": "none",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "name": "Tecla 2 · tecla",
+   "x": 648,
+   "y": 57,
+   "layer": 3,
+   "condition": "!(window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(2) > 0)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellKey(2)}",
+    "font": "GameFont",
+    "size": 16,
+    "width": 48,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 57,
+   "type": "icon",
+   "name": "Tecla 2 · icono de la tecla",
+   "x": 660,
+   "y": 57,
+   "layer": 3,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(2) > 0",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellKeyIcon(2)",
+    "scale": 0.75,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 16,
+   "type": "shape",
+   "name": "Tecla 3 · hueco",
+   "x": 704,
+   "y": 8,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 48,
+    "height": 48,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 17,
+   "type": "icon",
+   "name": "Tecla 3 · icono",
+   "x": 708,
+   "y": 12,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(3).iconIndex",
+    "scale": 1.25,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 18,
+   "type": "gauge",
+   "name": "Tecla 3 · espera",
+   "x": 706,
+   "y": 10,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(3).wait",
+    "max": "1",
+    "width": 44,
+    "height": 44,
+    "direction": "up",
+    "color1": "#000000",
+    "color2": "#000000",
+    "back": "",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 170,
+    "motion": "none",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "name": "Tecla 3 · tecla",
+   "x": 704,
+   "y": 57,
+   "layer": 3,
+   "condition": "!(window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(3) > 0)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellKey(3)}",
+    "font": "GameFont",
+    "size": 16,
+    "width": 48,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 58,
+   "type": "icon",
+   "name": "Tecla 3 · icono de la tecla",
+   "x": 716,
+   "y": 57,
+   "layer": 3,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(3) > 0",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellKeyIcon(3)",
+    "scale": 0.75,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 20,
+   "type": "shape",
+   "name": "Tecla 4 · hueco",
+   "x": 760,
+   "y": 8,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 48,
+    "height": 48,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 21,
+   "type": "icon",
+   "name": "Tecla 4 · icono",
+   "x": 764,
+   "y": 12,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(4)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(4).iconIndex",
+    "scale": 1.25,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 22,
+   "type": "gauge",
+   "name": "Tecla 4 · espera",
+   "x": 762,
+   "y": 10,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellSlot && SAOR.DOMINA.API.spellSlot(4)",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellSlot(4).wait",
+    "max": "1",
+    "width": 44,
+    "height": 44,
+    "direction": "up",
+    "color1": "#000000",
+    "color2": "#000000",
+    "back": "",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 170,
+    "motion": "none",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "name": "Tecla 4 · tecla",
+   "x": 760,
+   "y": 57,
+   "layer": 3,
+   "condition": "!(window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(4) > 0)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellKey(4)}",
+    "font": "GameFont",
+    "size": 16,
+    "width": 48,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 59,
+   "type": "icon",
+   "name": "Tecla 4 · icono de la tecla",
+   "x": 772,
+   "y": 57,
+   "layer": 3,
+   "condition": "window.SAOR && SAOR.DOMINA.API.spellKeyIcon && SAOR.DOMINA.API.spellKeyIcon(4) > 0",
+   "props": {
+    "value": "SAOR.DOMINA.API.spellKeyIcon(4)",
+    "scale": 0.75,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "name": "Tecla 1 · cantidad",
+   "x": 595,
+   "y": 8,
+   "layer": 3,
+   "condition": "",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellSlot(1) && SAOR.DOMINA.API.spellSlot(1).count}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 30,
+    "align": "left",
+    "color": "#ffe066",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "name": "Tecla 2 · cantidad",
+   "x": 651,
+   "y": 8,
+   "layer": 3,
+   "condition": "",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellSlot(2) && SAOR.DOMINA.API.spellSlot(2).count}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 30,
+    "align": "left",
+    "color": "#ffe066",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "name": "Tecla 3 · cantidad",
+   "x": 707,
+   "y": 8,
+   "layer": 3,
+   "condition": "",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellSlot(3) && SAOR.DOMINA.API.spellSlot(3).count}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 30,
+    "align": "left",
+    "color": "#ffe066",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "name": "Tecla 4 · cantidad",
+   "x": 763,
+   "y": 8,
+   "layer": 3,
+   "condition": "",
+   "props": {
+    "value": "${SAOR.DOMINA.API.spellSlot(4) && SAOR.DOMINA.API.spellSlot(4).count}",
+    "font": "GameFont",
+    "size": 14,
+    "width": 30,
+    "align": "left",
+    "color": "#ffe066",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 28,
+   "type": "shape",
+   "name": "Arma · hueco",
+   "x": 12,
+   "y": 112,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 44,
+    "height": 44,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "name": "Arma · icono",
+   "x": 18,
+   "y": 118,
+   "layer": 1,
+   "condition": "",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 30,
+   "type": "gauge",
+   "name": "Arma · desgaste verde",
+   "x": 15,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('weapon').durability >= 0 && SAOR.DOMINA.API.gear('weapon').rate > 0.75",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#2b8a3e",
+    "color2": "#69db7c",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 60,
+   "type": "gauge",
+   "name": "Arma · desgaste verde claro",
+   "x": 15,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('weapon').durability >= 0 && SAOR.DOMINA.API.gear('weapon').rate > 0.5 && SAOR.DOMINA.API.gear('weapon').rate <= 0.75",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#5c940d",
+    "color2": "#c0eb75",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 31,
+   "type": "gauge",
+   "name": "Arma · desgaste amarillo",
+   "x": 15,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('weapon').durability >= 0 && SAOR.DOMINA.API.gear('weapon').rate > 0.25 && SAOR.DOMINA.API.gear('weapon').rate <= 0.5",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#e67700",
+    "color2": "#ffd43b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 61,
+   "type": "gauge",
+   "name": "Arma · desgaste naranja",
+   "x": 15,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('weapon').durability >= 0 && SAOR.DOMINA.API.gear('weapon').rate > 0.1 && SAOR.DOMINA.API.gear('weapon').rate <= 0.25",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#d9480f",
+    "color2": "#ff922b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 32,
+   "type": "gauge",
+   "name": "Arma · desgaste rojo",
+   "x": 15,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('weapon').durability >= 0 && SAOR.DOMINA.API.gear('weapon').rate <= 0.1",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('weapon').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#a61e1e",
+    "color2": "#ff6b6b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 33,
+   "type": "shape",
+   "name": "Escudo · hueco",
+   "x": 62,
+   "y": 112,
+   "layer": 0,
+   "condition": "",
+   "props": {
+    "shape": "rect",
+    "width": 44,
+    "height": 44,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 210,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 255,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "name": "Escudo · icono",
+   "x": 68,
+   "y": 118,
+   "layer": 1,
+   "condition": "",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 35,
+   "type": "gauge",
+   "name": "Escudo · desgaste verde",
+   "x": 65,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('shield').durability >= 0 && SAOR.DOMINA.API.gear('shield').rate > 0.75",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#2b8a3e",
+    "color2": "#69db7c",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 62,
+   "type": "gauge",
+   "name": "Escudo · desgaste verde claro",
+   "x": 65,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('shield').durability >= 0 && SAOR.DOMINA.API.gear('shield').rate > 0.5 && SAOR.DOMINA.API.gear('shield').rate <= 0.75",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#5c940d",
+    "color2": "#c0eb75",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 36,
+   "type": "gauge",
+   "name": "Escudo · desgaste amarillo",
+   "x": 65,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('shield').durability >= 0 && SAOR.DOMINA.API.gear('shield').rate > 0.25 && SAOR.DOMINA.API.gear('shield').rate <= 0.5",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#e67700",
+    "color2": "#ffd43b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 63,
+   "type": "gauge",
+   "name": "Escudo · desgaste naranja",
+   "x": 65,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('shield').durability >= 0 && SAOR.DOMINA.API.gear('shield').rate > 0.1 && SAOR.DOMINA.API.gear('shield').rate <= 0.25",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#d9480f",
+    "color2": "#ff922b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 37,
+   "type": "gauge",
+   "name": "Escudo · desgaste rojo",
+   "x": 65,
+   "y": 150,
+   "layer": 2,
+   "condition": "SAOR.DOMINA.API.gear('shield').durability >= 0 && SAOR.DOMINA.API.gear('shield').rate <= 0.1",
+   "props": {
+    "value": "SAOR.DOMINA.API.gear('shield').rate",
+    "max": "1",
+    "width": 38,
+    "height": 4,
+    "direction": "right",
+    "color1": "#a61e1e",
+    "color2": "#ff6b6b",
+    "back": "#101010",
+    "outline": 0,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffffff",
+    "trailDelay": 20
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 38,
+   "type": "shape",
+   "name": "Estado 1 · hueco",
+   "x": 114,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(1)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "name": "Estado 1 · icono",
+   "x": 116,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(1).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "name": "Estado 1 · tiempo",
+   "x": 112,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(1)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(1).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 41,
+   "type": "shape",
+   "name": "Estado 2 · hueco",
+   "x": 154,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(2)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "name": "Estado 2 · icono",
+   "x": 156,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(2).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "name": "Estado 2 · tiempo",
+   "x": 152,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(2)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(2).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 44,
+   "type": "shape",
+   "name": "Estado 3 · hueco",
+   "x": 194,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(3)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "name": "Estado 3 · icono",
+   "x": 196,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(3).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "name": "Estado 3 · tiempo",
+   "x": 192,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(3)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(3).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 47,
+   "type": "shape",
+   "name": "Estado 4 · hueco",
+   "x": 234,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(4)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "name": "Estado 4 · icono",
+   "x": 236,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(4)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(4).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "name": "Estado 4 · tiempo",
+   "x": 232,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(4)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(4).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 50,
+   "type": "shape",
+   "name": "Estado 5 · hueco",
+   "x": 274,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(5)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "name": "Estado 5 · icono",
+   "x": 276,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(5)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(5).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "name": "Estado 5 · tiempo",
+   "x": 272,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(5)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(5).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 53,
+   "type": "shape",
+   "name": "Estado 6 · hueco",
+   "x": 314,
+   "y": 116,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(6)",
+   "props": {
+    "shape": "rect",
+    "width": 36,
+    "height": 36,
+    "fill": "solid",
+    "color1": "#10141c",
+    "opacity1": 200,
+    "color2": "#000000",
+    "opacity2": 200,
+    "outline": 2,
+    "outlineColor": "#e9c349",
+    "outlineOpacity": 220,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 54,
+   "type": "icon",
+   "name": "Estado 6 · icono",
+   "x": 316,
+   "y": 118,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(6)",
+   "props": {
+    "value": "SAOR.DOMINA.API.stateSlot(6).iconIndex",
+    "scale": 1,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "name": "Estado 6 · tiempo",
+   "x": 312,
+   "y": 152,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.API.stateSlot && SAOR.DOMINA.API.stateSlot(6)",
+   "props": {
+    "value": "${SAOR.DOMINA.API.stateSlot(6).time}",
+    "font": "GameFont",
+    "size": 13,
+    "width": 40,
+    "align": "center",
+    "color": "#ffffff",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 220
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 66,
+   "type": "shape",
+   "name": "Compañero 1 · fondo",
+   "x": 9,
+   "y": 172,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "shape": "rect",
+    "width": 150,
+    "height": 36,
+    "fill": "vertical",
+    "color1": "#1c2230",
+    "opacity1": 90,
+    "color2": "#0e1118",
+    "opacity2": 200,
+    "outline": 1,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 200,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 67,
+   "type": "icon",
+   "name": "Compañero 1 · qué hace",
+   "x": 13,
+   "y": 176,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(1).icon",
+    "scale": 0.85,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "name": "Compañero 1 · nombre",
+   "x": 45,
+   "y": 174,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(1).name}",
+    "size": 14,
+    "width": 58,
+    "align": "left",
+    "color": "#ffffff",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "name": "Compañero 1 · PV · texto",
+   "x": 101,
+   "y": 175,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(1).hp}/${SAOR.DOMINA.Companions.slot(1).mhp}",
+    "size": 12,
+    "width": 52,
+    "align": "right",
+    "color": "#ffd8d8",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 70,
+   "type": "gauge",
+   "name": "Compañero 1 · PV",
+   "x": 45,
+   "y": 192,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(1).hp",
+    "max": "SAOR.DOMINA.Companions.slot(1).mhp",
+    "width": 108,
+    "height": 7,
+    "direction": "right",
+    "color1": "#c92a2a",
+    "color2": "#ff6b6b",
+    "back": "#2a0f12",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 71,
+   "type": "gauge",
+   "name": "Compañero 1 · PM",
+   "x": 45,
+   "y": 201,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(1)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(1).mp",
+    "max": "SAOR.DOMINA.Companions.slot(1).mmp",
+    "width": 108,
+    "height": 4,
+    "direction": "right",
+    "color1": "#1971c2",
+    "color2": "#74c0fc",
+    "back": "#0d1b2a",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 72,
+   "type": "shape",
+   "name": "Compañero 2 · fondo",
+   "x": 9,
+   "y": 212,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "shape": "rect",
+    "width": 150,
+    "height": 36,
+    "fill": "vertical",
+    "color1": "#1c2230",
+    "opacity1": 90,
+    "color2": "#0e1118",
+    "opacity2": 200,
+    "outline": 1,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 200,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 73,
+   "type": "icon",
+   "name": "Compañero 2 · qué hace",
+   "x": 13,
+   "y": 216,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(2).icon",
+    "scale": 0.85,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "name": "Compañero 2 · nombre",
+   "x": 45,
+   "y": 214,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(2).name}",
+    "size": 14,
+    "width": 58,
+    "align": "left",
+    "color": "#ffffff",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "name": "Compañero 2 · PV · texto",
+   "x": 101,
+   "y": 215,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(2).hp}/${SAOR.DOMINA.Companions.slot(2).mhp}",
+    "size": 12,
+    "width": 52,
+    "align": "right",
+    "color": "#ffd8d8",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 76,
+   "type": "gauge",
+   "name": "Compañero 2 · PV",
+   "x": 45,
+   "y": 232,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(2).hp",
+    "max": "SAOR.DOMINA.Companions.slot(2).mhp",
+    "width": 108,
+    "height": 7,
+    "direction": "right",
+    "color1": "#c92a2a",
+    "color2": "#ff6b6b",
+    "back": "#2a0f12",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 77,
+   "type": "gauge",
+   "name": "Compañero 2 · PM",
+   "x": 45,
+   "y": 241,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(2)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(2).mp",
+    "max": "SAOR.DOMINA.Companions.slot(2).mmp",
+    "width": 108,
+    "height": 4,
+    "direction": "right",
+    "color1": "#1971c2",
+    "color2": "#74c0fc",
+    "back": "#0d1b2a",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 78,
+   "type": "shape",
+   "name": "Compañero 3 · fondo",
+   "x": 9,
+   "y": 252,
+   "layer": 0,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "shape": "rect",
+    "width": 150,
+    "height": 36,
+    "fill": "vertical",
+    "color1": "#1c2230",
+    "opacity1": 90,
+    "color2": "#0e1118",
+    "opacity2": 200,
+    "outline": 1,
+    "outlineColor": "#4a5568",
+    "outlineOpacity": 200,
+    "blend": 0
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 79,
+   "type": "icon",
+   "name": "Compañero 3 · qué hace",
+   "x": 13,
+   "y": 256,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(3).icon",
+    "scale": 0.85,
+    "opacity": 255
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "name": "Compañero 3 · nombre",
+   "x": 45,
+   "y": 254,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(3).name}",
+    "size": 14,
+    "width": 58,
+    "align": "left",
+    "color": "#ffffff",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "name": "Compañero 3 · PV · texto",
+   "x": 101,
+   "y": 255,
+   "layer": 2,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "value": "${SAOR.DOMINA.Companions.slot(3).hp}/${SAOR.DOMINA.Companions.slot(3).mhp}",
+    "size": 12,
+    "width": 52,
+    "align": "right",
+    "color": "#ffd8d8",
+    "font": "GameFont",
+    "opacity": 255,
+    "outlineColor": "#000000",
+    "outlineOpacity": 200
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 82,
+   "type": "gauge",
+   "name": "Compañero 3 · PV",
+   "x": 45,
+   "y": 272,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(3).hp",
+    "max": "SAOR.DOMINA.Companions.slot(3).mhp",
+    "width": 108,
+    "height": 7,
+    "direction": "right",
+    "color1": "#c92a2a",
+    "color2": "#ff6b6b",
+    "back": "#2a0f12",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  },
+  {
+   "id": 83,
+   "type": "gauge",
+   "name": "Compañero 3 · PM",
+   "x": 45,
+   "y": 281,
+   "layer": 1,
+   "condition": "window.SAOR && SAOR.DOMINA.Companions && SAOR.DOMINA.Companions.slot(3)",
+   "props": {
+    "value": "SAOR.DOMINA.Companions.slot(3).mp",
+    "max": "SAOR.DOMINA.Companions.slot(3).mmp",
+    "width": 108,
+    "height": 4,
+    "direction": "right",
+    "color1": "#1971c2",
+    "color2": "#74c0fc",
+    "back": "#0d1b2a",
+    "outline": 1,
+    "outlineColor": "#000000",
+    "opacity": 255,
+    "motion": "trail",
+    "motionSpeed": 0.12,
+    "trailColor": "#ffe066",
+    "trailDelay": 30
+   },
+   "anim": {
+    "x": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "y": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    },
+    "scale": {
+     "speed": 0,
+     "loop": true,
+     "min": 1,
+     "max": 1
+    },
+    "rotation": {
+     "speed": 0,
+     "loop": true,
+     "min": 0,
+     "max": 0
+    }
+   }
+  }
+ ]
+}

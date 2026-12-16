@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.cuerpo",
+ "note": "Prueba 1 · cuerpo a cuerpo simple: te ve, se acerca y golpea de cerca. Para probar percepción, persecución, cajas de golpe, daño, muerte, botín y retroceso. No sale de su terreno (leashPx).",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 2
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 109,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.5,
+  "cooldownTicks": 70
+ }
+}

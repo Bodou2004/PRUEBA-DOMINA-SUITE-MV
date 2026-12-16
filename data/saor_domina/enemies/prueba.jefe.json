@@ -1,0 +1,76 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.jefe",
+ "note": "Prueba 15 · jefe: tres fases por vida. Hasta el 66 %: pesado con armadura. Del 66 al 33 %: a distancia, dispara. Bajo el 33 %: embiste y llama murciélagos.",
+ "look": {
+  "image": "img/characters/$BigMonster1.png",
+  "index": 0
+ },
+ "collider": {
+  "x": -24,
+  "y": -16,
+  "width": 48,
+  "height": 16
+ },
+ "hurtbox": {
+  "x": -36,
+  "y": -84,
+  "width": 72,
+  "height": 80
+ },
+ "actions": {
+  "attack": "prueba.machaque"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 360,
+  "attackRangePx": 72,
+  "alignPx": 40,
+  "speedPx": 0.9,
+  "cooldownTicks": 90
+ },
+ "armor": true,
+ "knockbackScale": 0.2,
+ "phases": [
+  {
+   "hp": 66,
+   "animationId": 106,
+   "scale": 0.6,
+   "armor": false,
+   "brain": {
+    "type": "ranged",
+    "attackRangePx": 300,
+    "minPx": 150,
+    "speedPx": 1.2,
+    "cooldownTicks": 50
+   },
+   "actions": {
+    "attack": "prueba.lanzar"
+   },
+   "shoot": "prueba.disparo"
+  },
+  {
+   "hp": 33,
+   "animationId": 106,
+   "scale": 0.6,
+   "armor": false,
+   "brain": {
+    "type": "chase",
+    "attackRangePx": 220,
+    "alignPx": 30,
+    "speedPx": 1.4,
+    "cooldownTicks": 80
+   },
+   "actions": {
+    "attack": "prueba.embestida"
+   },
+   "summon": {
+    "enemy": "prueba.volador",
+    "max": 2,
+    "animationId": 101,
+    "scale": 0.4
+   }
+  }
+ ]
+}

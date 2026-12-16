@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "actors": {
+  "2": {
+   "traits": {
+    "prudence": 20,
+    "aggression": 85
+   },
+   "magic": {
+    "use": "random",
+    "often": 70,
+    "keys": [
+     "fireball",
+     "spark"
+    ]
+   }
+  },
+  "4": {
+   "traits": {
+    "prudence": 85,
+    "aggression": 20
+   },
+   "magic": {
+    "use": "save",
+    "often": 85,
+    "keys": [
+     "fireball",
+     "whirl"
+    ]
+   }
+  },
+  "3": {
+   "magic": {
+    "use": "turns",
+    "often": 55,
+    "keys": [
+     "spark",
+     "whirl"
+    ]
+   }
+  }
+ }
+}

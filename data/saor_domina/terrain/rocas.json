@@ -1,0 +1,17 @@
+{
+ "schema": "saor.domina.terrain",
+ "schemaVersion": 1,
+ "id": "rocas",
+ "tag": 2,
+ "name": "Rocas",
+ "note": "Las piedras pequeñas: la espada no las corta, pero se levantan como «Roca» y se lanzan.",
+ "cut": false,
+ "lift": "rock",
+ "cutSe": "",
+ "loot": [
+  {
+   "weight": 1,
+   "kind": null
+  }
+ ]
+}

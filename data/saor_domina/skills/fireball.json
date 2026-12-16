@@ -1,0 +1,70 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "fireball",
+ "sealed": true,
+ "menuTags": [
+  "Proyectil",
+  "Fuego"
+ ],
+ "name": "Bola de fuego",
+ "note": "Proyectil recto. Su fotograma dura lo que el vuelo (240 px a 7 px por tick); si lo alargas o acortas, la lista de fotogramas se repite mientras vuela. La caja envuelve la llama: el efecto se dibuja 30 px por encima del punto del suelo desde el que se mide.",
+ "cast": "player.cast",
+ "type": "projectile",
+ "cooldownTicks": 30,
+ "spawn": {
+  "x": 29,
+  "y": 0
+ },
+ "heightPx": 30,
+ "speedPx": 7,
+ "distancePx": 240,
+ "pierceMax": 0,
+ "returns": false,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 35,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -52,
+      "width": 28,
+      "height": 44
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 67,
+  "scale": 0.1,
+  "color": "#ff7a1a",
+  "radius": 6
+ },
+ "impact": {
+  "animationId": 3,
+  "scale": 0.15,
+  "noScreenFlash": true
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 14,
+   "knockbackPx": 80,
+   "outward": true
+  }
+ },
+ "shots": {
+  "count": 1,
+  "everyTicks": 0,
+  "lateralPx": 0
+ },
+ "collider": {
+  "x": -4,
+  "y": -31,
+  "width": 8,
+  "height": 8
+ }
+}

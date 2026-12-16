@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.embestida",
+ "note": "Prueba 9 · embestida: nada más verte, apunta mientras se prepara (aviso en rojo) y cruza 216 px hacia donde estabas, en cualquier dirección (acción «aimed»). Si choca contra una pared queda aturdido (bonkTicks): su momento débil.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 5
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.embestida"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 260,
+  "attackRangePx": 220,
+  "alignPx": 220,
+  "speedPx": 1,
+  "cooldownTicks": 100
+ }
+}

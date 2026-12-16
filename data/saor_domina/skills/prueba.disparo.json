@@ -1,0 +1,54 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "prueba.disparo",
+ "sealed": true,
+ "name": "Disparo (prueba)",
+ "note": "El disparo de los enemigos de prueba a distancia (torreta, a distancia, jefe): sale apuntado al jugador, vuela 360 px a 4 px por tick y se para en las paredes. Daño: la habilidad de la base de datos con <SAOR Spell: prueba.disparo>.",
+ "cast": "player.cast",
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 24,
+  "y": 0
+ },
+ "heightPx": 24,
+ "speedPx": 4,
+ "distancePx": 360,
+ "pierceMax": 0,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -10,
+      "y": -34,
+      "width": 20,
+      "height": 20
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#b197fc",
+  "radius": 7
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 14,
+   "knockbackPx": 80
+  }
+ },
+ "collider": {
+  "x": -4,
+  "y": -8,
+  "width": 8,
+  "height": 8
+ }
+}

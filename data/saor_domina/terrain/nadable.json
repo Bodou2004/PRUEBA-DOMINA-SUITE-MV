@@ -1,0 +1,19 @@
+{
+ "schema": "saor.domina.terrain",
+ "schemaVersion": 1,
+ "id": "nadable",
+ "tag": 5,
+ "name": "Nadable",
+ "note": "Agua honda: el jugador entra nadando (bloque «nadar» de la hoja), más despacio; los que andan no entran y lo que vuela pasa por encima. Nadando no ataca, no se cubre ni corre.",
+ "cut": false,
+ "lift": "",
+ "cutSe": "",
+ "swim": true,
+ "speedScale": 0.6,
+ "loot": [
+  {
+   "weight": 1,
+   "kind": null
+  }
+ ]
+}

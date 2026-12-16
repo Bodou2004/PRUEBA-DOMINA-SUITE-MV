@@ -1,0 +1,24 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "boomerang",
+ "name": "Boomerang",
+ "type": "boomerang",
+ "note": "Objeto especial: un arma especial de la base de datos (tipo de arma que nadie equipa en la mano) con <SAOR Objeto: boomerang> en su nota. Se pone en T o U en el menú Acciones. Mientras dura el lanzamiento, la dirección que mantengas (ocho) es por donde sale; no hace daño: congela.",
+ "action": "player.boomerang",
+ "effect": "boomerang.flight",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "cooldownTicks": 12,
+ "projectile": {
+  "image": "img/saor_domina/Objects/BM_BOOMERANG1.png",
+  "cellWidth": 72,
+  "cellHeight": 72,
+  "scale": 0.5,
+  "spinDeg": 30
+ },
+ "triggersEvents": true,
+ "pulls": true,
+ "aim": true
+}

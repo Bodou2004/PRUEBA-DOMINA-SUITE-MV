@@ -1,0 +1,34 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.volador",
+ "note": "Prueba 14 · volador: el pasto, las piedras y el agua no lo paran (las paredes sí).",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 0
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -44,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.mordisco"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 260,
+  "attackRangePx": 40,
+  "alignPx": 20,
+  "speedPx": 1.8,
+  "cooldownTicks": 50
+ },
+ "flying": true
+}

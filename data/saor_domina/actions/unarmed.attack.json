@@ -1,0 +1,241 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "unarmed.attack",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Ataque sin arma. Empieza como copia del ataque con espada: elige su movimiento del spritesheet y sus cajas en el editor (F7).",
+ "input": "attack",
+ "damage": {
+  "attack": true
+ },
+ "costPolicy": {
+  "mode": "none",
+  "reason": "skill 1 costs 1 TP and Boro starts the map with 0 TP; costs belong to the skill/cooldown increment"
+ },
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": {
+   "speedScale": 0.5
+  }
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 8,
+   "into": [
+    "move",
+    "attack"
+   ]
+  },
+  {
+   "from": "startup",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  },
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  }
+ ],
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 10,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 7,
+    "frame": "boro.b2.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.down.p1",
+    "hitboxes": [
+     {
+      "x": 12,
+      "y": -67,
+      "width": 10,
+      "height": 66
+     }
+    ]
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.down.p2",
+    "hitboxes": [
+     {
+      "x": -18,
+      "y": -8,
+      "width": 36,
+      "height": 28
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 7,
+    "hitboxes": [],
+    "frame": "boro.b2.down.p2"
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.down.p1",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 7,
+    "frame": "boro.b2.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.left.p1",
+    "hitboxes": [
+     {
+      "x": -20,
+      "y": -68,
+      "width": 10,
+      "height": 67
+     }
+    ]
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.left.p2",
+    "hitboxes": [
+     {
+      "x": -41,
+      "y": -69,
+      "width": 26,
+      "height": 68
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 7,
+    "hitboxes": [],
+    "frame": "boro.b2.left.p2"
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.left.p1",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 7,
+    "frame": "boro.b2.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.right.p1",
+    "hitboxes": [
+     {
+      "x": 12,
+      "y": -69,
+      "width": 10,
+      "height": 67
+     }
+    ]
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.right.p2",
+    "hitboxes": [
+     {
+      "x": 14,
+      "y": -69,
+      "width": 26,
+      "height": 68
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 7,
+    "hitboxes": [],
+    "frame": "boro.b2.right.p2"
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.right.p1",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 7,
+    "frame": "boro.b2.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.up.p1",
+    "hitboxes": [
+     {
+      "x": -23,
+      "y": -67,
+      "width": 11,
+      "height": 66
+     }
+    ]
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b2.up.p2",
+    "hitboxes": [
+     {
+      "x": -18,
+      "y": -84,
+      "width": 36,
+      "height": 28
+     }
+    ]
+   },
+   {
+    "phase": "recovery",
+    "ticks": 7,
+    "frame": "boro.b2.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.up.p1",
+    "hitboxes": []
+   }
+  ]
+ },
+ "movement": 2
+}

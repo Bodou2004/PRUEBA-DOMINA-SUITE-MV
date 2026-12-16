@@ -1,0 +1,35 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.pesado",
+ "note": "Prueba 3 · pesado: lento, mucha vida, golpe fuerte con aviso largo. Con armadura mientras carga y golpea (los golpes le hacen daño pero no lo paran); en su recuperación sí se le interrumpe. Casi no retrocede (knockbackScale).",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 3
+ },
+ "collider": {
+  "x": -16,
+  "y": -14,
+  "width": 32,
+  "height": 14
+ },
+ "hurtbox": {
+  "x": -20,
+  "y": -44,
+  "width": 40,
+  "height": 40
+ },
+ "actions": {
+  "attack": "prueba.machaque"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 220,
+  "attackRangePx": 64,
+  "alignPx": 30,
+  "speedPx": 0.8,
+  "cooldownTicks": 100
+ },
+ "armor": true,
+ "knockbackScale": 0.25
+}

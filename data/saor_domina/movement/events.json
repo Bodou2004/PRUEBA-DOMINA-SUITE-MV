@@ -1,0 +1,18 @@
+{
+ "schema": "saor.domina.events",
+ "schemaVersion": 1,
+ "events": {
+  "npc_ronda": {
+   "mapId": 26,
+   "eventId": 48,
+   "routeId": "ronda_lab",
+   "enabled": true
+  },
+  "npc_solido": {
+   "mapId": 26,
+   "eventId": 6,
+   "routeId": "npc_solido_ruta",
+   "enabled": true
+  }
+ }
+}

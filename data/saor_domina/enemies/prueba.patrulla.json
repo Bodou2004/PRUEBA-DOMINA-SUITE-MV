@@ -1,0 +1,54 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.patrulla",
+ "note": "Prueba 6 · patrullero: recorre su ruta (un cuadrado de 4×3 casillas). Al verte se queda alerta («!»), te persigue, te busca un momento si te pierde y vuelve a su ruta: PATROL → ALERT → CHASE → RETURN.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 1
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "patrol",
+  "aggroPx": 200,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.6,
+  "cooldownTicks": 70,
+  "route": [
+   [
+    0,
+    0
+   ],
+   [
+    192,
+    0
+   ],
+   [
+    192,
+    144
+   ],
+   [
+    0,
+    144
+   ]
+  ],
+  "alertTicks": 40,
+  "loseTicks": 90,
+  "routeWaitTicks": 30
+ }
+}

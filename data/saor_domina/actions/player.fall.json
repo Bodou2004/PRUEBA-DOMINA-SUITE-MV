@@ -1,0 +1,312 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.fall",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Caer en un agujero (mv/holes): gira por las cuatro direcciones mientras se hace pequeño (bloque 14 de la hoja, «caerse»). Al acabar, el agujero lo lleva a su destino o lo devuelve al borde.",
+ "movement": 13,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.right.p2",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.down.p2",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.up.p2",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b13.left.p2",
+    "hitboxes": []
+   }
+  ]
+ }
+}

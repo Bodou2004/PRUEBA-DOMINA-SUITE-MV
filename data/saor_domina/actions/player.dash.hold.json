@@ -1,0 +1,113 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.dash.hold",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Dash continuo (movimiento de la casilla Esquiva): como el dash, pero mientras mantienes el botón (Mayús, ○ en el mando) la fase de golpe se repite y sigues corriendo, atravesando a los enemigos; cada «hold.cycleTicks» cuesta de nuevo lo que cuesta su habilidad, y sin magia o al soltar termina. Bloque 13 de la hoja.",
+ "movement": 12,
+ "intangible": true,
+ "ghost": true,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.down.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.down.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.down.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.left.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.left.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.left.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.right.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.right.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.right.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 2,
+    "frame": "boro.b12.up.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b12.up.p1",
+    "hitboxes": [],
+    "advancePx": 120
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b12.up.p2",
+    "hitboxes": [],
+    "advancePx": 10
+   }
+  ]
+ },
+ "hold": {
+  "cycleTicks": 15
+ }
+}

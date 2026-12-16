@@ -1,0 +1,43 @@
+{
+ "schema": "saor.domina.object",
+ "schemaVersion": 1,
+ "id": "grass",
+ "name": "Mata de pasto",
+ "note": "No es un evento del mapa: es lo que se lleva el líder al levantar con Interactuar una mata de pasto (un tile con la Terrain Tag del pasto), dibujada con el mismo tile. Lo que había en la mata sale al levantarla (Botín del pasto); al romperse no suelta nada más.",
+ "collider": {
+  "x": -10,
+  "y": -10,
+  "width": 20,
+  "height": 10
+ },
+ "carry": {
+  "heightPx": 48
+ },
+ "modes": [
+  "throw",
+  "place"
+ ],
+ "throw": {
+  "distancePx": 144,
+  "speedPx": 10,
+  "arcPx": 14,
+  "hitbox": {
+   "x": -16,
+   "y": -30,
+   "width": 32,
+   "height": 30
+  },
+  "damage": {
+   "databaseSkillId": 1
+  },
+  "reactions": {
+   "onHit": {
+    "hitstopTicks": 3,
+    "hitstunTicks": 12,
+    "knockbackPx": 80
+   }
+  }
+ },
+ "breakAnimationId": 1,
+ "breakAnimationScale": 0.15
+}

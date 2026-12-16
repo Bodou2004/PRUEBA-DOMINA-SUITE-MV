@@ -1,0 +1,100 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.boomerang",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Lanzar el boomerang: el brazo atrás un instante (8 ticks) (mientras, la dirección que mantengas es por donde saldrá), el lanzamiento (spawn) y vuelta al reposo. Sprites provisionales del bloque 3.",
+ "movement": 3,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.down.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.down.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b0.down.p1",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.left.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.left.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b0.left.p1",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.right.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.right.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b0.right.p1",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.up.p2",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.up.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b0.up.p1",
+    "hitboxes": []
+   }
+  ]
+ }
+}

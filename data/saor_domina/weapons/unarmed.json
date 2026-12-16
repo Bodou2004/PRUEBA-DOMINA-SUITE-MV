@@ -1,0 +1,82 @@
+{
+ "schema": "saor.domina.weapon",
+ "schemaVersion": 1,
+ "id": "unarmed",
+ "name": "Sin arma",
+ "purpose": "Se usa cuando el líder no tiene nada equipado, el arma equipada no tiene definición de SAOR o la guardó (Ataque + Escudo a la vez). Cada golpe sale siempre; con un enemigo cerca da un paso corto hacia él (y de lado, para que el golpe le dé). Grafo de golpes (actionSet.chain): a tiempo, mano derecha, mano izquierda y patada derecha; tras una pausa después de una mano, la patada izquierda. actionSet.combo queda como cadena simple de respaldo.",
+ "appliesTo": {
+  "unarmed": true
+ },
+ "visual": null,
+ "actionSet": {
+  "attack": "unarmed.attack",
+  "combo": [
+   "unarmed.punch.right",
+   "unarmed.punch.left",
+   "unarmed.kick"
+  ],
+  "chain": {
+   "blows": {
+    "derecha": {
+     "action": "unarmed.punch.right",
+     "x": 108,
+     "y": 92
+    },
+    "izquierda": {
+     "action": "unarmed.punch.left",
+     "x": 266,
+     "y": 17
+    },
+    "patada": {
+     "action": "unarmed.kick",
+     "x": 450,
+     "y": 20
+    },
+    "patada izquierda": {
+     "action": "unarmed.kick.left",
+     "x": 465,
+     "y": 146
+    }
+   },
+   "links": [
+    {
+     "from": null,
+     "to": "derecha",
+     "input": "tap"
+    },
+    {
+     "from": "derecha",
+     "to": "izquierda",
+     "input": "tap",
+     "openTick": 18,
+     "lateTicks": 8
+    },
+    {
+     "from": "izquierda",
+     "to": "patada",
+     "input": "tap",
+     "openTick": 18,
+     "lateTicks": 8
+    },
+    {
+     "from": "derecha",
+     "to": "patada izquierda",
+     "input": "pause",
+     "pauseTicks": [
+      14,
+      36
+     ]
+    },
+    {
+     "from": "izquierda",
+     "to": "patada izquierda",
+     "input": "pause",
+     "pauseTicks": [
+      14,
+      36
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "sword.attack",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Espadazo del control base (cualquier líder). Movimiento candidato B2; mantener el botón al terminar el golpe carga el giratorio.",
+ "input": "attack",
+ "damage": {
+  "attack": true
+ },
+ "costPolicy": {
+  "mode": "none",
+  "reason": "skill 1 costs 1 TP and Boro starts the map with 0 TP; costs belong to the skill/cooldown increment"
+ },
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": {
+   "speedScale": 0.5
+  }
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 8,
+   "into": [
+    "move",
+    "attack"
+   ]
+  },
+  {
+   "from": "startup",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  },
+  {
+   "from": "recovery",
+   "afterTick": 0,
+   "into": [
+    "pressedMove"
+   ]
+  }
+ ],
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 10,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.down.p0",
+    "hitboxes": [
+     {
+      "x": -64,
+      "y": -49,
+      "width": 51,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": -18,
+     "y": -33,
+     "rotation": -90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.down.p1",
+    "hitboxes": [
+     {
+      "x": -53,
+      "y": -22,
+      "width": 77,
+      "height": 36
+     }
+    ],
+    "weapon": {
+     "x": 14,
+     "y": -14,
+     "rotation": -126,
+     "renderOrder": "front"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "hitboxes": [
+     {
+      "x": -23,
+      "y": -22,
+      "width": 45,
+      "height": 55
+     }
+    ],
+    "frame": "boro.b1.down.p1",
+    "weapon": {
+     "x": 17,
+     "y": -12,
+     "rotation": -180,
+     "renderOrder": "front"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b1.down.p2",
+    "hitboxes": [],
+    "weapon": {
+     "x": 19,
+     "y": -39,
+     "rotation": 121,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.down.p1",
+    "hitboxes": [],
+    "weapon": {
+     "hidden": true
+    }
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b1.left.p0",
+    "hitboxes": [],
+    "weapon": {
+     "x": 5,
+     "y": -68,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.left.p1",
+    "hitboxes": [
+     {
+      "x": -54,
+      "y": -72,
+      "width": 66,
+      "height": 43
+     }
+    ],
+    "weapon": {
+     "x": -20,
+     "y": -36,
+     "rotation": -42,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.left.p1",
+    "hitboxes": [
+     {
+      "x": -68,
+      "y": -47,
+      "width": 80,
+      "height": 26
+     },
+     {
+      "x": -68,
+      "y": -67,
+      "width": 80,
+      "height": 20
+     }
+    ],
+    "weapon": {
+     "x": -22,
+     "y": -33,
+     "rotation": -90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b1.left.p2",
+    "hitboxes": [],
+    "weapon": {
+     "x": 0,
+     "y": -23,
+     "rotation": -143,
+     "renderOrder": "front"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.left.p1",
+    "hitboxes": [],
+    "weapon": {
+     "hidden": true
+    }
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b1.right.p0",
+    "hitboxes": [],
+    "weapon": {
+     "x": -6,
+     "y": -67,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.right.p1",
+    "hitboxes": [
+     {
+      "x": -12,
+      "y": -76,
+      "width": 66,
+      "height": 44
+     }
+    ],
+    "weapon": {
+     "x": 18,
+     "y": -35,
+     "rotation": 32,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.right.p1",
+    "hitboxes": [
+     {
+      "x": -12,
+      "y": -46,
+      "width": 78,
+      "height": 23
+     },
+     {
+      "x": -12,
+      "y": -68,
+      "width": 78,
+      "height": 22
+     }
+    ],
+    "weapon": {
+     "x": 20,
+     "y": -34,
+     "rotation": 90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b1.right.p2",
+    "hitboxes": [],
+    "weapon": {
+     "x": -1,
+     "y": -21,
+     "rotation": 143,
+     "renderOrder": "front"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.right.p1",
+    "hitboxes": [],
+    "weapon": {
+     "hidden": true
+    }
+   }
+  ],
+  "up": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.up.p0",
+    "hitboxes": [
+     {
+      "x": 11,
+      "y": -94,
+      "width": 56,
+      "height": 53
+     }
+    ],
+    "weapon": {
+     "x": 17,
+     "y": -47,
+     "rotation": 90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.up.p1",
+    "hitboxes": [
+     {
+      "x": -23,
+      "y": -106,
+      "width": 47,
+      "height": 84
+     }
+    ],
+    "weapon": {
+     "x": -17,
+     "y": -67,
+     "rotation": 45,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b1.up.p1",
+    "hitboxes": [
+     {
+      "x": -24,
+      "y": -117,
+      "width": 47,
+      "height": 95
+     }
+    ],
+    "weapon": {
+     "x": -17,
+     "y": -72,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 3,
+    "frame": "boro.b1.up.p2",
+    "hitboxes": [],
+    "weapon": {
+     "x": -22,
+     "y": -38,
+     "rotation": -48,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b0.up.p1",
+    "hitboxes": [],
+    "weapon": {
+     "hidden": true
+    }
+   }
+  ]
+ },
+ "movement": 1,
+ "cuts": true
+}

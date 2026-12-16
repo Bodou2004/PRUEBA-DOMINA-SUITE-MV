@@ -1,0 +1,73 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "bow.arrow",
+ "sealed": true,
+ "name": "Flecha",
+ "note": "La flecha del arco (objeto especial): recta hasta que golpea, choca o llega a su alcance. Sale del punto de su dirección (spawnByFacing), medido desde los pies de quien dispara.",
+ "tool": true,
+ "cast": "player.bow",
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 20,
+  "y": 0
+ },
+ "heightPx": 38,
+ "speedPx": 12,
+ "distancePx": 288,
+ "pierceMax": 0,
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#ffffff",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 2,
+   "hitstunTicks": 14,
+   "knockbackPx": 80
+  }
+ },
+ "collider": {
+  "x": -4,
+  "y": -41,
+  "width": 8,
+  "height": 8
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -12,
+      "y": -41,
+      "width": 24,
+      "height": 8
+     }
+    ]
+   }
+  ]
+ },
+ "spawnByFacing": {
+  "down": {
+   "x": 6,
+   "y": 6
+  },
+  "left": {
+   "x": -18,
+   "y": -2
+  },
+  "right": {
+   "x": 20,
+   "y": -2
+  },
+  "up": {
+   "x": -6,
+   "y": -10
+  }
+ }
+}

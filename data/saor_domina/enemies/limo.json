@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "limo.tackle"
+ },
+ "id": "limo",
+ "note": "Static Limo of the lab: turns to face Boro and lunges when he is in range.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 1
+ },
+ "brain": {
+  "type": "static",
+  "aggroPx": 103,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 0,
+  "cooldownTicks": 90
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "firebottle.flight",
+ "sealed": true,
+ "name": "Botella de fuego (vuelo)",
+ "note": "La botella de fuego (objeto especial) por el aire: va en arco (el arcPx de su aspecto) dando vueltas hasta que golpea, choca o llega a su alcance; ahí se rompe.",
+ "tool": true,
+ "cast": "player.bottle",
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 18,
+  "y": 0
+ },
+ "heightPx": 24,
+ "speedPx": 6,
+ "distancePx": 168,
+ "pierceMax": 0,
+ "collider": {
+  "x": -4,
+  "y": -28,
+  "width": 8,
+  "height": 8
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -10,
+      "y": -34,
+      "width": 20,
+      "height": 20
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#ff7a2a",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 2,
+   "hitstunTicks": 10,
+   "knockbackPx": 40
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "saor.domina.terrain",
+ "schemaVersion": 1,
+ "id": "pasto",
+ "tag": 1,
+ "name": "Pasto",
+ "note": "Las matas de pasto: se cortan con los ataques que cortan y se levantan como «Mata de pasto». Lo que sale, una cosa como mucho.",
+ "cut": true,
+ "lift": "grass",
+ "cutSe": "",
+ "loot": [
+  {
+   "weight": 85,
+   "kind": null
+  },
+  {
+   "weight": 15,
+   "kind": "item",
+   "id": 1,
+   "min": 1,
+   "max": 1
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "saor.domina.weapontype",
+ "schemaVersion": 1,
+ "id": "espada",
+ "name": "Espada",
+ "behavior": "melee",
+ "from": "weapon",
+ "mvType": 2,
+ "note": "Cuerpo a cuerpo: se lleva en la mano y golpea con su ataque. Un arma nueva de este tipo copia la imagen y los ataques de «weapon» (Espada corta)."
+}

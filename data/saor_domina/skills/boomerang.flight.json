@@ -1,0 +1,63 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "boomerang.flight",
+ "sealed": true,
+ "name": "Vuelo del boomerang",
+ "note": "Lo que vuela del boomerang (objeto especial): no hace daño, congela (el enemigo se queda quieto y azul «freezeTicks» ticks). Sale hacia donde apuntas durante el lanzamiento (ocho direcciones), vuelve a tus manos al llegar a su distancia o al tocar algo, y si choca con una pared rebota y vuelve más rápido (bounceSpeedPx).",
+ "tool": true,
+ "cast": "player.throw",
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 20,
+  "y": 0
+ },
+ "heightPx": 24,
+ "speedPx": 5,
+ "distancePx": 176,
+ "pierceMax": 0,
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#ffffff",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 2,
+   "hitstunTicks": 14,
+   "knockbackPx": 80
+  }
+ },
+ "collider": {
+  "x": -4,
+  "y": -8,
+  "width": 8,
+  "height": 8
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -12,
+      "y": -36,
+      "width": 24,
+      "height": 24
+     }
+    ]
+   }
+  ]
+ },
+ "returns": true,
+ "homing": true,
+ "returnSpeedPx": 6,
+ "catchPx": 20,
+ "wallReturns": true,
+ "bounceSpeedPx": 10,
+ "harmless": true,
+ "freezeTicks": 150
+}

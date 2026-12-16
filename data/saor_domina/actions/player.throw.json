@@ -1,0 +1,99 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.throw",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "movement": 3,
+ "note": "Lanzar el objeto cargado: brazos adelante y vuelta al reposo (10 ticks; antes 18, 05-12-2026).",
+ "movementPolicy": {
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.down.p1",
+    "spawn": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b16.down.p2",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.left.p1",
+    "spawn": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b16.left.p2",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.right.p1",
+    "spawn": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b16.right.p2",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 3,
+    "frame": "boro.b16.up.p1",
+    "spawn": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 4,
+    "frame": "boro.b16.up.p2",
+    "hitboxes": []
+   }
+  ]
+ }
+}

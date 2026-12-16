@@ -1,0 +1,123 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.golpe",
+ "owner": "enemy",
+ "note": "Enemigos de prueba: un golpe cuerpo a cuerpo. Aviso en rojo, se lanza 16 px hacia delante con el cuerpo y se recupera.",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 14,
+   "knockbackPx": 80
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 13,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -14,
+      "width": 28,
+      "height": 22
+     }
+    ],
+    "advancePx": 16
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 13,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": -28,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 16
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 13,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -30,
+      "width": 24,
+      "height": 26
+     }
+    ],
+    "advancePx": 16
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 13,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -44,
+      "width": 28,
+      "height": 20
+     }
+    ],
+    "advancePx": 16
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ]
+ }
+}

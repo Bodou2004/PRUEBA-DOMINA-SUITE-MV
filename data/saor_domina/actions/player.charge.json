@@ -1,0 +1,262 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.charge",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Carga del ataque giratorio: se repite mientras se mantiene Atacar. Sus cajas son las que golpean (un solo golpe por enemigo y carga). Sprites del bloque 5.",
+ "movement": 5,
+ "movementPolicy": {
+  "active": {
+   "speedScale": 1
+  }
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.down.p0",
+    "hitboxes": [
+     {
+      "x": 5,
+      "y": -34,
+      "width": 20,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": 16,
+     "y": -30,
+     "rotation": -180,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.down.p1",
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -32,
+      "width": 20,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": 15,
+     "y": -29,
+     "rotation": -180,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.down.p2",
+    "hitboxes": [
+     {
+      "x": 4,
+      "y": -33,
+      "width": 20,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": 14,
+     "y": -29,
+     "rotation": -180,
+     "renderOrder": "behind"
+    }
+   }
+  ],
+  "left": [
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.left.p0",
+    "hitboxes": [
+     {
+      "x": -52,
+      "y": -39,
+      "width": 40,
+      "height": 25
+     }
+    ],
+    "weapon": {
+     "x": -4,
+     "y": -26,
+     "rotation": -90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.left.p1",
+    "hitboxes": [
+     {
+      "x": -52,
+      "y": -39,
+      "width": 40,
+      "height": 25
+     }
+    ],
+    "weapon": {
+     "x": -5,
+     "y": -25,
+     "rotation": -90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.left.p2",
+    "hitboxes": [
+     {
+      "x": -52,
+      "y": -39,
+      "width": 40,
+      "height": 25
+     }
+    ],
+    "weapon": {
+     "x": -6,
+     "y": -26,
+     "rotation": -90,
+     "renderOrder": "behind"
+    }
+   }
+  ],
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.right.p0",
+    "hitboxes": [
+     {
+      "x": 7,
+      "y": -46,
+      "width": 54,
+      "height": 23
+     }
+    ],
+    "weapon": {
+     "x": 14,
+     "y": -34,
+     "rotation": 90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.right.p1",
+    "hitboxes": [
+     {
+      "x": 8,
+      "y": -46,
+      "width": 54,
+      "height": 23
+     }
+    ],
+    "weapon": {
+     "x": 15,
+     "y": -33,
+     "rotation": 90,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.right.p2",
+    "hitboxes": [
+     {
+      "x": 9,
+      "y": -46,
+      "width": 54,
+      "height": 23
+     }
+    ],
+    "weapon": {
+     "x": 15,
+     "y": -33,
+     "rotation": 90,
+     "renderOrder": "behind"
+    }
+   }
+  ],
+  "up": [
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.up.p0",
+    "hitboxes": [
+     {
+      "x": -20,
+      "y": -85,
+      "width": 15,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": -15,
+     "y": -39,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.up.p1",
+    "hitboxes": [
+     {
+      "x": -20,
+      "y": -85,
+      "width": 15,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": -16,
+     "y": -38,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b5.up.p2",
+    "hitboxes": [
+     {
+      "x": -20,
+      "y": -85,
+      "width": 15,
+      "height": 49
+     }
+    ],
+    "weapon": {
+     "x": -17,
+     "y": -37,
+     "rotation": 0,
+     "renderOrder": "behind"
+    }
+   }
+  ]
+ },
+ "damage": {
+  "attack": true
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 10,
+   "knockbackPx": 80
+  }
+ }
+}

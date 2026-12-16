@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "enabled": true,
+ "screen": {
+  "background": "img/perplo/preload/loading",
+  "text": "Cargando... %1",
+  "done": "Hecho",
+  "fade": true,
+  "fontSize": 28,
+  "gaugeBack": "rgba(0, 0, 0, 0.4)",
+  "gaugeColor": "rgba(0, 255, 0, 1)"
+ },
+ "imageCacheMP": 30,
+ "cacheAudio": [
+  "bgm",
+  "bgs",
+  "me"
+ ],
+ "folders": {
+  "audio/bgm": {
+   "mode": "important",
+   "files": []
+  },
+  "audio/me": {
+   "mode": "important",
+   "files": []
+  },
+  "img/characters": {
+   "mode": "all",
+   "files": []
+  },
+  "img/faces": {
+   "mode": "important",
+   "files": []
+  },
+  "img/pictures": {
+   "mode": "all",
+   "files": []
+  },
+  "img/system": {
+   "mode": "all",
+   "files": []
+  },
+  "img/tilesets": {
+   "mode": "important",
+   "files": []
+  }
+ }
+}

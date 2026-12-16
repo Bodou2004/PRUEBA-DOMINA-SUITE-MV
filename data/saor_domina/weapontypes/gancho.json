@@ -1,0 +1,10 @@
+{
+ "schema": "saor.domina.weapontype",
+ "schemaVersion": 1,
+ "id": "gancho",
+ "name": "Gancho",
+ "behavior": "hookshot",
+ "from": "hookshot",
+ "mvType": 7,
+ "note": "Objeto especial: va en la tecla T o U, dispara una cadena que se engancha (SAOR enganche) y te lleva hasta allí. Uno nuevo copia el objeto especial «hookshot»."
+}

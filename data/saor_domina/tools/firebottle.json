@@ -1,0 +1,29 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "firebottle",
+ "name": "Botellas de fuego",
+ "type": "bottle",
+ "note": "Objeto especial: un OBJETO de la base de datos («Botella de fuego», el 15) con <SAOR Objeto: firebottle> en su nota, que es a la vez su munición. Vuela en arco dando vueltas (arcPx) y donde se rompe estalla (firebottle.burst, hace daño) y deja fuego en algunas casillas del 3 × 3 de alrededor (firebottle.flame: sigue quemando). Otra botella (ácido, magia) es otro objeto de tipo bottle con lo suyo.",
+ "action": "player.bottle",
+ "effect": "firebottle.flight",
+ "splash": "firebottle.burst",
+ "damage": {
+  "databaseSkillId": 9
+ },
+ "cooldownTicks": 16,
+ "projectile": {
+  "image": "",
+  "icon": 32,
+  "scale": 0.8,
+  "spinDeg": 16,
+  "arcPx": 30
+ },
+ "triggersEvents": true,
+ "pulls": false,
+ "aim": true,
+ "ammo": {
+  "databaseItemId": 15
+ },
+ "flames": "firebottle.flame"
+}

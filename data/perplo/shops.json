@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "shops": {
+    "tienda_prueba": {
+      "name": "TIENDA DE PRUEBA",
+      "seller": {
+        "face": "Protagonist",
+        "faceIndex": 6,
+        "bust": "",
+        "lines": { "welcome": "", "buy": "", "sell": "", "poor": "", "bye": "" }
+      },
+      "stock": { "w10": 1, "a5": 2 },
+      "restock": { "every": "day", "at": "06:00" },
+      "percent": -10,
+      "percentSwitch": 0,
+      "percentVariable": 0
+    }
+  }
+}

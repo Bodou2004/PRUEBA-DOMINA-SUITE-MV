@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- PERPLO HUD EDITOR sin juego (se abre en data/hud_app.html o como sección «HUD» de PERPLO F7).
+     Carga MV y los plugins del proyecto sin arrancar el juego: la base de datos, las imágenes,
+     el mapa inicial de fondo y el editor de HUD integrado. Base: la carpeta del proyecto. -->
+<html>
+<head>
+  <meta charset="UTF-8">
+  <base href="../">
+  <link rel="stylesheet" type="text/css" href="fonts/gamefont.css">
+  <title>PERPLO · Editor de HUD</title>
+  <script>
+    window.PERPLO_HUD_STANDALONE = true;
+    if (location.protocol === 'file:') {
+      window.PERPLO_HUD_ROOT = decodeURIComponent(new URL('../', location.href).pathname).replace(/^\/([A-Za-z]:)/, '$1');
+    } else if (typeof process !== 'undefined') {
+      try {
+        var path = require('path');
+        var dir = process.mainModule ? path.dirname(process.mainModule.filename) : process.cwd();
+        if (path.basename(dir).toLowerCase() === 'data') dir = path.dirname(dir);
+        window.PERPLO_HUD_ROOT = dir;
+      } catch (e) { window.PERPLO_HUD_ROOT = ''; }
+    }
+  </script>
+</head>
+<body style="margin:0;background:#0c0f1d;color:#e8eaf6;font:14px 'Segoe UI',sans-serif">
+  <p id="loading" style="padding:24px">Cargando el editor de HUD…</p>
+  <script src="js/libs/pixi.js"></script>
+  <script src="js/libs/pixi-tilemap.js"></script>
+  <script src="js/libs/pixi-picture.js"></script>
+  <script src="js/libs/fpsmeter.js"></script>
+  <script src="js/libs/lz-string.js"></script>
+  <script src="js/libs/iphone-inline-video.browser.js"></script>
+  <script src="js/rpg_core.js"></script>
+  <script src="js/rpg_managers.js"></script>
+  <script src="js/rpg_objects.js"></script>
+  <script src="js/rpg_scenes.js"></script>
+  <script src="js/rpg_sprites.js"></script>
+  <script src="js/rpg_windows.js"></script>
+  <script src="js/plugins.js"></script>
+  <script>
+    // Se anula window.onload para que main.js ni plugins como SRD_GameUpgrade arranquen el juego ni redimensionen la ventana
+    Object.defineProperty(window, 'onload', { configurable: true, get: function () { return null; }, set: function () {} });
+  </script>
+  <script>
+    PluginManager.setup($plugins);
+    window.addEventListener('load', function () {
+      var say = function (text) { var el = document.getElementById('loading'); if (el) el.textContent = text; };
+      if (!window.PERPLO || !PERPLO.HUD || !PERPLO.HUD.standalone) {
+        return say('PERPLO_HUD_EDITOR no está activo en js/plugins.js de este proyecto: actívalo en el Gestor de plugins de RPG Maker.');
+      }
+      try {
+        PERPLO.HUD.standalone();
+      } catch (err) {
+        console.error(err);
+        say('No se pudo abrir el editor de HUD: ' + err.message + ' (detalles con F12).');
+      }
+    });
+  </script>
+</body>
+</html>

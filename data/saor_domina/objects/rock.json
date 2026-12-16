@@ -1,0 +1,43 @@
+{
+ "schema": "saor.domina.object",
+ "schemaVersion": 1,
+ "id": "rock",
+ "name": "Roca",
+ "note": "No es un evento del mapa: es lo que se lleva el líder al levantar con Interactuar una piedra (un tile con la Terrain Tag de las rocas), dibujada con el mismo tile. Pesa más que el pasto: vuela menos y hace más daño.",
+ "collider": {
+  "x": -15,
+  "y": -16,
+  "width": 30,
+  "height": 16
+ },
+ "carry": {
+  "heightPx": 50
+ },
+ "modes": [
+  "throw",
+  "place"
+ ],
+ "throw": {
+  "distancePx": 120,
+  "speedPx": 8,
+  "arcPx": 14,
+  "hitbox": {
+   "x": -16,
+   "y": -30,
+   "width": 32,
+   "height": 30
+  },
+  "damage": {
+   "databaseSkillId": 1
+  },
+  "reactions": {
+   "onHit": {
+    "hitstopTicks": 5,
+    "hitstunTicks": 18,
+    "knockbackPx": 80
+   }
+  }
+ },
+ "breakAnimationId": 1,
+ "breakAnimationScale": 0.2
+}

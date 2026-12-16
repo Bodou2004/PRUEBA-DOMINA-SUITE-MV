@@ -1,0 +1,28 @@
+{
+ "schema": "saor.domina.tool",
+ "schemaVersion": 1,
+ "id": "bomb",
+ "name": "Bombas",
+ "type": "bomb",
+ "note": "Objeto especial: un OBJETO de la base de datos («Bomba», el 12) con <SAOR Objeto: bomb> en su nota, que es a la vez su munición (cada bomba gasta una). Se pone en T o U en el menú Acciones. La tecla saca una bomba ya alzada (el objeto «bomb» de objects/): Atacar o la misma tecla la lanza (cae y se queda), Interactuar la deja en el suelo y se vuelve a levantar. La mecha (fuseTicks) corre desde que sale: parpadea en rojo cada vez más rápido (no se marca nada en el suelo). Al acabar explota donde esté (también en las manos, y entonces te daña): su efecto «bomb.blast». El dibujo es la bola negra de !Other1 (celda 9): cámbialo aquí cuando haya uno propio (BOMB_...).",
+ "object": "bomb",
+ "fuseTicks": 150,
+ "effect": "bomb.blast",
+ "damage": {
+  "databaseSkillId": 1
+ },
+ "cooldownTicks": 12,
+ "projectile": {
+  "image": "img/characters/!Other1.png",
+  "cellWidth": 48,
+  "cellHeight": 48,
+  "cell": 9
+ },
+ "triggersEvents": true,
+ "pulls": false,
+ "cuts": true,
+ "breaks": true,
+ "ammo": {
+  "databaseItemId": 12
+ }
+}

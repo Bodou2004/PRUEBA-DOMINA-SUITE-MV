@@ -1,0 +1,134 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.bow",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Disparar con el arco (objeto especial): bloque 11 del spritesheet (el duodécimo), cada columna una sola vez. La flecha sale en el fotograma marcado «spawn».",
+ "movement": 11,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "free"
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 2,
+   "into": [
+    "move",
+    "attack"
+   ]
+  }
+ ],
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b11.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "frame": "boro.b11.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b11.down.p2",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b11.down.p2",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b11.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "frame": "boro.b11.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b11.left.p2",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b11.left.p2",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b11.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "frame": "boro.b11.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b11.right.p2",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b11.right.p2",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b11.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "startup",
+    "ticks": 10,
+    "frame": "boro.b11.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 8,
+    "frame": "boro.b11.up.p2",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b11.up.p2",
+    "hitboxes": []
+   }
+  ]
+ }
+}

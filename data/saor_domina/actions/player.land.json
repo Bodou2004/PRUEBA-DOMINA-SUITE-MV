@@ -1,0 +1,215 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.land",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Llegar por un agujero (mv/holes): cae desde arriba sobre la casilla, agitándose (bloque 14, «caerse», girando), y acaba de pie. El juego espera mientras tanto.",
+ "movement": 13,
+ "movementPolicy": {
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "frame": "boro.b0.down.p1",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "frame": "boro.b0.left.p1",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "frame": "boro.b0.right.p1",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "frame": "boro.b13.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 8,
+    "frame": "boro.b0.up.p1",
+    "hitboxes": []
+   }
+  ]
+ }
+}

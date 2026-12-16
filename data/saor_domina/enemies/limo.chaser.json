@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "limo.tackle"
+ },
+ "id": "limo.chaser",
+ "note": "Moving Limo of the reserved room: chases Boro and lunges.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 1
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 240,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.5,
+  "cooldownTicks": 75
+ }
+}

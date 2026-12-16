@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.huye",
+ "note": "Prueba 8 · huye: se aleja de ti mientras estás a menos de 160 px, rodeando las paredes; nunca ataca.",
+ "look": {
+  "image": "img/characters/animales.png",
+  "index": 0
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "flee",
+  "aggroPx": 160,
+  "attackRangePx": 40,
+  "alignPx": 20,
+  "speedPx": 2.4,
+  "cooldownTicks": 60
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "prueba.sangre",
+ "sealed": false,
+ "menuTags": [
+  "Prueba",
+  "Fuego"
+ ],
+ "name": "Prueba: Fuego de sangre",
+ "note": "Ejemplo de PERPLO_SKILLS_CORE: cuesta vida (<HP Cost: 3>) en lugar de magia.",
+ "cast": "player.cast",
+ "type": "projectile",
+ "cooldownTicks": 30,
+ "spawn": {
+  "x": 29,
+  "y": 0
+ },
+ "heightPx": 30,
+ "speedPx": 7,
+ "distancePx": 240,
+ "pierceMax": 0,
+ "returns": false,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 35,
+    "hitboxes": [
+     {
+      "x": -14,
+      "y": -52,
+      "width": 28,
+      "height": 44
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 67,
+  "scale": 0.1,
+  "color": "#ff7a1a",
+  "radius": 6
+ },
+ "impact": {
+  "animationId": 3,
+  "scale": 0.15,
+  "noScreenFlash": true
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 14,
+   "knockbackPx": 80,
+   "outward": true
+  }
+ },
+ "shots": {
+  "count": 1,
+  "everyTicks": 0,
+  "lateralPx": 0
+ },
+ "collider": {
+  "x": -4,
+  "y": -31,
+  "width": 8,
+  "height": 8
+ }
+}

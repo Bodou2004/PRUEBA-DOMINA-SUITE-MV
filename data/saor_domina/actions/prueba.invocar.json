@@ -1,0 +1,85 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.invocar",
+ "owner": "enemy",
+ "note": "Enemigo de prueba «invocador»: conjura (aviso en rojo) y en el fotograma «spawn» llama a uno más de su «summon».",
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 22,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 22,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 22,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 22,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 30,
+    "hitboxes": []
+   }
+  ]
+ }
+}

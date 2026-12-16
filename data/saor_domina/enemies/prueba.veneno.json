@@ -1,0 +1,33 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.veneno",
+ "note": "Prueba 11 · estado alterado: su mordisco envenena (Veneno (prueba), 5 turnos del mapa). Para ver que el combate no es solo daño directo.",
+ "look": {
+  "image": "img/characters/Evil.png",
+  "index": 6
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.mordisco.veneno"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 240,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.4,
+  "cooldownTicks": 80
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.roll",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Rodar (control base, Mayús / RT). Básico: se desplaza hacia delante, sin invulnerabilidad. Bloque 7 de la hoja.",
+ "movement": 7,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b7.down.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b7.down.p1",
+    "hitboxes": [],
+    "advancePx": 60
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b7.down.p2",
+    "hitboxes": [],
+    "advancePx": 6
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b7.left.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b7.left.p1",
+    "hitboxes": [],
+    "advancePx": 60
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b7.left.p2",
+    "hitboxes": [],
+    "advancePx": 6
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b7.right.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b7.right.p1",
+    "hitboxes": [],
+    "advancePx": 60
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b7.right.p2",
+    "hitboxes": [],
+    "advancePx": 6
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 3,
+    "frame": "boro.b7.up.p0",
+    "hitboxes": [],
+    "advancePx": 6
+   },
+   {
+    "phase": "active",
+    "ticks": 10,
+    "frame": "boro.b7.up.p1",
+    "hitboxes": [],
+    "advancePx": 60
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b7.up.p2",
+    "hitboxes": [],
+    "advancePx": 6
+   }
+  ]
+ },
+ "guard": {
+  "block": "half",
+  "knockbackScale": 0.5
+ }
+}

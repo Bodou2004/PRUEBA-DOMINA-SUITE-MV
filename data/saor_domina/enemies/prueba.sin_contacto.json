@@ -1,0 +1,34 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.sin_contacto",
+ "note": "Prueba 1b · como el de cuerpo a cuerpo, pero tocarlo no hace daño (celda «Contacto» de F7 apagada): solo duele su golpe. Ponte pegado a él y compáralo con el de al lado.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 2
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.golpe"
+ },
+ "brain": {
+  "type": "chase",
+  "aggroPx": 240,
+  "attackRangePx": 44,
+  "alignPx": 20,
+  "speedPx": 1.5,
+  "cooldownTicks": 70
+ },
+ "contact": false
+}

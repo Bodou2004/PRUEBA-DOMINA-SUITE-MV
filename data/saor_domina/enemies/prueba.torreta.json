@@ -1,0 +1,35 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.torreta",
+ "note": "Prueba 5 · torreta: no se mueve (velocidad 0) ni retrocede al golpearla; te ve, te apunta y dispara si nada tapa la línea.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 4
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.lanzar"
+ },
+ "brain": {
+  "type": "ranged",
+  "aggroPx": 300,
+  "attackRangePx": 300,
+  "alignPx": 0,
+  "speedPx": 0,
+  "cooldownTicks": 75
+ },
+ "shoot": "prueba.disparo",
+ "knockbackScale": 0
+}

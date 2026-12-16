@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- The SAOR DOMINA editor on its own (the «SAOR DOMINA Editor» program opens this page of the project). It loads MV and
+     the project's plugins as the game does, but does not start the game: the database, the images and DOMINA's data are
+     there, and the editor takes the whole window. Everything below is read from the project (base: its folder). -->
+<html>
+<head>
+  <meta charset="UTF-8">
+  <base href="../../">
+  <link rel="stylesheet" type="text/css" href="fonts/gamefont.css">
+  <title>SAOR DOMINA · Editor</title>
+  <script>
+    // the project's folder, for reading and writing files with Node (this page is two folders inside it)
+    window.SAOR_DOMINA_ROOT = decodeURIComponent(new URL('../../', location.href).pathname).replace(/^\/([A-Za-z]:)/, '$1');
+  </script>
+</head>
+<body style="margin:0;background:#0c0f1d;color:#e8eaf6;font:14px 'Segoe UI',sans-serif">
+  <p id="loading" style="padding:24px">Cargando el proyecto…</p>
+  <script src="js/libs/pixi.js"></script>
+  <script src="js/libs/pixi-tilemap.js"></script>
+  <script src="js/libs/pixi-picture.js"></script>
+  <script src="js/libs/lz-string.js"></script>
+  <script src="js/rpg_core.js"></script>
+  <script src="js/rpg_managers.js"></script>
+  <script src="js/rpg_objects.js"></script>
+  <script src="js/rpg_scenes.js"></script>
+  <script src="js/rpg_sprites.js"></script>
+  <script src="js/rpg_windows.js"></script>
+  <script src="js/plugins.js"></script>
+  <script>
+    // the game's start (main.js sets window.onload) is not on this page: a plugin that wraps it (SRD_GameUpgrade: it resizes the
+    // window it is in) finds nothing and does nothing, inside PERPLO F7 too
+    Object.defineProperty(window, 'onload', { configurable: true, get: function () { return null; }, set: function () {} });
+  </script>
+  <script>
+    PluginManager.setup($plugins); // the plugins load in order, before «load»
+    window.addEventListener('load', function () {
+      var say = function (text) { document.getElementById('loading').textContent = text; };
+      if (!window.SAOR || !SAOR.DOMINA || !SAOR.DOMINA.require) return say('SAOR DOMINA no está activo en js/plugins.js de este proyecto: actívalo en el Gestor de plugins de RPG Maker.');
+      try { SAOR.DOMINA.require('mv/editor').standalone(); }
+      catch (err) { console.error(err); say('No se pudo abrir el editor: ' + err.message + ' (detalles con F12).'); }
+    });
+  </script>
+</body>
+</html>

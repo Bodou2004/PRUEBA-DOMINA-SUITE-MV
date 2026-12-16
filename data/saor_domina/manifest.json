@@ -1,0 +1,133 @@
+{
+ "schema": "saor.domina.manifest",
+ "schemaVersion": 3,
+ "sheets": [
+  "actors/boro.sheet.json"
+ ],
+ "actors": [
+  "actors/boro.animation.json"
+ ],
+ "actions": [
+  "actions/sword.attack.json",
+  "actions/sword.spin.json",
+  "actions/unarmed.attack.json",
+  "actions/player.lift.json",
+  "actions/player.throw.json",
+  "actions/limo.tackle.json",
+  "actions/player.roll.json",
+  "actions/player.cast.json",
+  "actions/player.charge.json",
+  "actions/player.bow.json",
+  "actions/player.boomerang.json",
+  "actions/prueba.golpe.json",
+  "actions/prueba.mordisco.json",
+  "actions/prueba.mordisco.veneno.json",
+  "actions/prueba.machaque.json",
+  "actions/prueba.lanzar.json",
+  "actions/prueba.embestida.json",
+  "actions/prueba.explosion.json",
+  "actions/prueba.invocar.json",
+  "actions/player.fall.json",
+  "actions/player.dash.json",
+  "actions/player.dash.hold.json",
+  "actions/player.land.json",
+  "actions/player.flask.json",
+  "actions/player.bottle.json",
+  "actions/player.hookshot.json",
+  "actions/unarmed.punch.right.json",
+  "actions/unarmed.punch.left.json",
+  "actions/unarmed.kick.json",
+  "actions/unarmed.kick.left.json"
+ ],
+ "weapons": [
+  "weapons/test_sword.json",
+  "weapons/unarmed.json",
+  "weapons/weapon.json",
+  "weapons/weapon_2.json"
+ ],
+ "shields": [
+  "shields/no_shield.json",
+  "shields/shield-prueba.json"
+ ],
+ "skills": [
+  "skills/fireball.json",
+  "skills/spark.json",
+  "skills/burst.json",
+  "skills/whirl.json",
+  "skills/boomerang.flight.json",
+  "skills/bow.arrow.json",
+  "skills/prueba.disparo.json",
+  "skills/prueba.sangre.json",
+  "skills/prueba.porcentaje.json",
+  "skills/prueba.mango.json",
+  "skills/prueba.usos.json",
+  "skills/prueba.condicion.json",
+  "skills/prueba.variable.json",
+  "skills/prueba.oculta.json",
+  "skills/bomb.blast.json",
+  "skills/hookshot.chain.json",
+  "skills/firebottle.flight.json",
+  "skills/firebottle.burst.json",
+  "skills/firebottle.flame.json",
+  "skills/egorayo.json"
+ ],
+ "enemies": [
+  "enemies/limo.json",
+  "enemies/limo.chaser.json",
+  "enemies/prueba.cuerpo.json",
+  "enemies/prueba.sin_contacto.json",
+  "enemies/prueba.rapido.json",
+  "enemies/prueba.pesado.json",
+  "enemies/prueba.distancia.json",
+  "enemies/prueba.torreta.json",
+  "enemies/prueba.patrulla.json",
+  "enemies/prueba.emboscada.json",
+  "enemies/prueba.huye.json",
+  "enemies/prueba.embestida.json",
+  "enemies/prueba.escudo.json",
+  "enemies/prueba.veneno.json",
+  "enemies/prueba.invocador.json",
+  "enemies/prueba.suicida.json",
+  "enemies/prueba.volador.json",
+  "enemies/prueba.jefe.json"
+ ],
+ "controls": [
+  "controls/player.json"
+ ],
+ "objects": [
+  "objects/jar.json",
+  "objects/crate.json",
+  "objects/grass.json",
+  "objects/rock.json",
+  "objects/bomb.json"
+ ],
+ "tools": [
+  "tools/boomerang.json",
+  "tools/bow.json",
+  "tools/bomb.json",
+  "tools/hookshot.json",
+  "tools/flask.json",
+  "tools/firebottle.json"
+ ],
+ "weapontypes": [
+  "weapontypes/espada.json",
+  "weapontypes/boomerang.json",
+  "weapontypes/arco.json",
+  "weapontypes/gancho.json"
+ ],
+ "terrain": [
+  "terrain/pasto.json",
+  "terrain/rocas.json",
+  "terrain/agujero.json",
+  "terrain/escalable.json",
+  "terrain/nadable.json"
+ ],
+ "menus": [
+  "menus/perplo_menu.json"
+ ],
+ "movement": {
+  "events": "movement/events.json",
+  "routes": "movement/routes.json"
+ },
+ "tiles": "tiles/tiles.json"
+}

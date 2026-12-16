@@ -1,0 +1,67 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "bomb.blast",
+ "name": "Explosión de la bomba",
+ "note": "La explosión de la bomba (objeto especial), donde esté al acabar la mecha: un óvalo que golpea a los enemigos (y a ti si la llevas en las manos), corta el pasto, rompe jarrones, hace estallar las otras bombas que alcanza y activa los eventos con «SAOR mecanismo bomb».",
+ "tool": true,
+ "cast": "player.lift",
+ "type": "nova",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 0,
+  "y": 0
+ },
+ "heightPx": 0,
+ "unblockable": true,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 51,
+    "hitboxes": [],
+    "blast": {
+     "animationId": 109,
+     "free": true,
+     "scale": 0.16,
+     "offsetX": 0,
+     "offsetY": -13,
+     "durationTicks": 51
+    },
+    "se": {
+     "name": "Explosion1",
+     "volume": 90,
+     "pitch": 100
+    },
+    "tracks": [
+     {
+      "kind": "hitboxes",
+      "offset": 0,
+      "ticks": 51,
+      "box": {
+       "x": -64,
+       "y": -62,
+       "width": 128,
+       "height": 100,
+       "round": true
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.2,
+  "color": "#ff8a2a",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 20,
+   "knockbackPx": 80,
+   "outward": true
+  }
+ }
+}

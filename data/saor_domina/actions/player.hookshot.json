@@ -1,0 +1,110 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.hookshot",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "note": "Objeto especial «Gancho»: extiende el brazo y dispara la cadena (en el fotograma «spawn»). Copia del gesto de los hechizos.",
+ "movement": 2,
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "free"
+ },
+ "cancels": [
+  {
+   "from": "recovery",
+   "afterTick": 4,
+   "into": [
+    "move",
+    "attack"
+   ]
+  }
+ ],
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b2.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b2.down.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 10,
+    "frame": "boro.b2.down.p2",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b2.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b2.left.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 10,
+    "frame": "boro.b2.left.p2",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b2.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b2.right.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 10,
+    "frame": "boro.b2.right.p2",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b2.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b2.up.p1",
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 10,
+    "frame": "boro.b2.up.p2",
+    "hitboxes": []
+   }
+  ]
+ }
+}

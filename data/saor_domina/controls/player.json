@@ -1,0 +1,132 @@
+{
+ "schema": "saor.domina.controls",
+ "schemaVersion": 1,
+ "id": "player",
+ "name": "Control base del líder",
+ "note": "Reglas comunes a quien esté primero en el grupo: carga del giratorio (la espada se queda fuera y hace daño a quien la toque, cancelando la carga), rodar con Mayús (ya no se corre), cubrirse y levantar, lanzar o dejar objetos. Camina más despacio (walk) y corre mientras se mantiene Interactuar (J) al moverse (sprint); corriendo no habla con nadie. Sin arma: cada golpe sale siempre, con un paso corto, y hacia el enemigo si está cerca; cadena de tres sin enfriamiento (combo).",
+ "charge": {
+  "ticks": 45,
+  "speedScale": 1,
+  "action": "player.charge"
+ },
+ "carry": {
+  "lift": "player.lift",
+  "throw": "player.throw",
+  "speedScale": 0.75
+ },
+ "roll": {
+  "action": "player.roll"
+ },
+ "run": false,
+ "walk": {
+  "speedScale": 0.65
+ },
+ "sprint": {
+  "speedScale": 1.2,
+  "holdTicks": 8
+ },
+ "stamina": {
+  "on": true,
+  "max": 100,
+  "regenPerSec": 30,
+  "delayTicks": 40,
+  "runPerSec": 20,
+  "runAgainAt": 25
+ },
+ "combo": {
+  "reachPx": 18,
+  "safePx": 4,
+  "stepPx": 6,
+  "lungeTicks": 6,
+  "windowTicks": 24,
+  "restTicks": 6,
+  "alignPx": 20
+ },
+ "spells": {
+  "slots": [
+   null,
+   "fireball",
+   null,
+   "spark"
+  ],
+  "requireLearned": true
+ },
+ "keys": [
+  "tool",
+  "spell",
+  "tool",
+  "spell"
+ ],
+ "tools": {
+  "slots": [
+   "boomerang",
+   null,
+   "bow",
+   null
+  ],
+  "requireOwned": true
+ },
+ "knockback": {
+  "player": 1,
+  "enemy": 1
+ },
+ "enemyStun": {
+  "minTicks": 24,
+  "comboHits": 3,
+  "graceTicks": 60,
+  "resetTicks": 60
+ },
+ "moves": {
+  "slots": [
+   {
+    "id": "dodge",
+    "name": "Esquiva",
+    "key": "shift",
+    "default": "roll"
+   },
+   {
+    "id": "attack",
+    "name": "Ataque especial",
+    "key": "attack",
+    "default": "spin"
+   }
+  ],
+  "list": [
+   {
+    "id": "roll",
+    "name": "Rodar",
+    "slot": "dodge",
+    "action": "player.roll",
+    "description": "Rueda hacia delante."
+   },
+   {
+    "id": "dash",
+    "name": "Dash",
+    "slot": "dodge",
+    "action": "player.dash",
+    "description": "Sale disparado hacia delante: atraviesa a los enemigos sin recibir daño y deja una estela."
+   },
+   {
+    "id": "dashhold",
+    "name": "Dash continuo",
+    "slot": "dodge",
+    "action": "player.dash.hold",
+    "description": "Mantén Mayús (○ en el mando) y sigues corriendo, atravesando a los enemigos; cuesta magia cada cuarto de segundo y termina al soltar."
+   },
+   {
+    "id": "spin",
+    "name": "Ataque giratorio",
+    "slot": "attack",
+    "kind": "spin",
+    "description": "Mantén el ataque y suéltalo: un giro con el arma que golpea alrededor."
+   },
+   {
+    "id": "egorayo",
+    "name": "Ego-Rayo",
+    "slot": "attack",
+    "kind": "egorayo",
+    "description": "Con la vida llena, cada tajo lanza la luz de la espada: vuela recta con todos los colores. Solo una a la vez."
+   }
+  ]
+ }
+}

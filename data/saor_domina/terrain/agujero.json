@@ -1,0 +1,20 @@
+{
+ "schema": "saor.domina.terrain",
+ "schemaVersion": 1,
+ "id": "agujero",
+ "tag": 3,
+ "name": "Agujero",
+ "note": "Un hueco en el suelo: el borde atrae al jugador hacia el medio de la casilla y, cuando está entero encima, se cae. Con destino (evento SAOR agujero, o nota del mapa <SAOR Caer: mapa>) aparece allí; sin destino pierde parte de la vida y vuelve al borde.",
+ "cut": false,
+ "lift": "",
+ "cutSe": "",
+ "hole": true,
+ "fallDamagePercent": 10,
+ "slipPx": 1.5,
+ "loot": [
+  {
+   "weight": 1,
+   "kind": null
+  }
+ ]
+}

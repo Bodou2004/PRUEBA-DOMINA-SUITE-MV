@@ -1,0 +1,16 @@
+{
+ "schema": "saor.domina.shield",
+ "schemaVersion": 1,
+ "id": "no_shield",
+ "name": "Sin escudo",
+ "note": "Cubrirse sin escudo: los golpes de frente hacen la mitad de daño (defensa de MV, parámetro GRD) y empujan menos.",
+ "appliesTo": {
+  "none": true
+ },
+ "guard": {
+  "block": "half",
+  "speedScale": 0.5,
+  "knockbackScale": 0.5,
+  "arcDeg": 180
+ }
+}

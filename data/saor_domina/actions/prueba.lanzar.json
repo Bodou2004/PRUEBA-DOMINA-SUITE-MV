@@ -1,0 +1,85 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "prueba.lanzar",
+ "owner": "enemy",
+ "note": "Enemigos de prueba a distancia: apunta (aviso en rojo) y deja salir su disparo en el fotograma marcado «spawn».",
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 16,
+    "telegraph": true,
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 4,
+    "hitboxes": [],
+    "spawn": true
+   },
+   {
+    "phase": "recovery",
+    "ticks": 20,
+    "hitboxes": []
+   }
+  ]
+ }
+}

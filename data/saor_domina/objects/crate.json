@@ -1,0 +1,20 @@
+{
+ "schema": "saor.domina.object",
+ "schemaVersion": 1,
+ "id": "crate",
+ "name": "Caja",
+ "note": "Evento con <SAOR Liftable: crate>. Se puede dejar en el suelo (modo \"place\") y empujar apoyándose contra ella (modo \"push\"): sirve para poner sobre placas y botones. No se lanza ni se rompe.",
+ "collider": {
+  "x": -20,
+  "y": -22,
+  "width": 40,
+  "height": 22
+ },
+ "carry": {
+  "heightPx": 52
+ },
+ "modes": [
+  "place",
+  "push"
+ ]
+}

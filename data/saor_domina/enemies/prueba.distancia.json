@@ -1,0 +1,35 @@
+{
+ "schema": "saor.domina.enemy",
+ "schemaVersion": 1,
+ "id": "prueba.distancia",
+ "note": "Prueba 4 · a distancia: se mantiene entre 120 y 260 px y dispara apuntando al jugador; si te acercas, retrocede; si una pared tapa la línea, se mueve para verte.",
+ "look": {
+  "image": "img/characters/Monster.png",
+  "index": 5
+ },
+ "collider": {
+  "x": -12,
+  "y": -12,
+  "width": 24,
+  "height": 12
+ },
+ "hurtbox": {
+  "x": -16,
+  "y": -36,
+  "width": 32,
+  "height": 32
+ },
+ "actions": {
+  "attack": "prueba.lanzar"
+ },
+ "brain": {
+  "type": "ranged",
+  "aggroPx": 320,
+  "attackRangePx": 260,
+  "alignPx": 0,
+  "speedPx": 1.2,
+  "cooldownTicks": 90,
+  "minPx": 120
+ },
+ "shoot": "prueba.disparo"
+}

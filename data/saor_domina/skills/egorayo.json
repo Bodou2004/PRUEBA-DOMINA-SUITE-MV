@@ -1,0 +1,73 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "egorayo",
+ "sealed": true,
+ "name": "Ego-Rayo",
+ "note": "Movimiento de «Ataque especial» (menú Movimientos, en lugar del giratorio): con toda la vida, cada tajo de la espada lanza la luz de la hoja: la imagen del arma con «_light» (carpeta de partículas), recta, del tamaño de la espada, con su color dando la vuelta al arcoíris. Nunca dos a la vez. Al golpear algo o chocar con una pared salta su partícula en X. El daño es el de su habilidad de la base de datos (<SAOR Especial: egorayo>).",
+ "cast": "player.cast",
+ "needsWeapon": {
+  "types": []
+ },
+ "type": "projectile",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 30,
+  "y": 0
+ },
+ "heightPx": 30,
+ "speedPx": 14.5,
+ "distancePx": 428,
+ "pierceMax": 0,
+ "returns": false,
+ "visual": {
+  "animationId": 0,
+  "scale": 0.1,
+  "color": "#ffffff",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 3,
+   "hitstunTicks": 14,
+   "knockbackPx": 80,
+   "outward": true
+  }
+ },
+ "shots": {
+  "count": 1,
+  "everyTicks": 0,
+  "lateralPx": 0
+ },
+ "collider": {
+  "x": -4,
+  "y": -34,
+  "width": 8,
+  "height": 8
+ },
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 30,
+    "hitboxes": [
+     {
+      "x": -19,
+      "y": -36,
+      "width": 38,
+      "height": 12
+     }
+    ]
+   }
+  ]
+ },
+ "impactParticle": {
+  "image": "particle_EgoRayo_light.png",
+  "pattern": "x",
+  "spreadPx": 34,
+  "ticks": 20,
+  "scale": 0.75,
+  "rainbow": true,
+  "atEnd": true
+ }
+}

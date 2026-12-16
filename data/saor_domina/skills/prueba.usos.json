@@ -1,0 +1,72 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "prueba.usos",
+ "sealed": false,
+ "menuTags": [
+  "Prueba",
+  "Vida"
+ ],
+ "name": "Prueba: Centella de tres usos",
+ "note": "Ejemplo de PERPLO_SKILLS_CORE: solo tres usos hasta curarse del todo (<Limit Uses: 3>).",
+ "cast": "player.cast",
+ "type": "strike",
+ "cooldownTicks": 45,
+ "spawn": {
+  "x": 96,
+  "y": 0
+ },
+ "heightPx": 32,
+ "timeline": {
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 14,
+    "hitboxes": [],
+    "visual": {
+     "animationId": 76,
+     "scale": 0.16
+    }
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "hitboxes": [
+     {
+      "x": -24,
+      "y": -48,
+      "width": 48,
+      "height": 56
+     }
+    ],
+    "se": {
+     "name": "Thunder1",
+     "volume": 80,
+     "pitch": 110
+    },
+    "flash": {
+     "color": [
+      255,
+      255,
+      255,
+      110
+     ],
+     "ticks": 10
+    }
+   }
+  ]
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.16,
+  "color": "#8fd3ff",
+  "radius": 22
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 4,
+   "hitstunTicks": 20,
+   "knockbackPx": 80
+  }
+ }
+}

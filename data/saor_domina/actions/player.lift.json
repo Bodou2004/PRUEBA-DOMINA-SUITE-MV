@@ -1,0 +1,96 @@
+{
+ "schema": "saor.domina.action",
+ "schemaVersion": 2,
+ "id": "player.lift",
+ "owner": "actor",
+ "status": "PENDING_CONFIRMATION",
+ "movement": 3,
+ "note": "Levantar un objeto <SAOR Liftable> (bloque 3 candidato: agacharse, agarrar, subir los brazos). El objeto sube mientras dura.",
+ "movementPolicy": {
+  "startup": "locked",
+  "active": "locked",
+  "recovery": "locked"
+ },
+ "timeline": {
+  "down": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.down.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.down.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b3.down.p2",
+    "hitboxes": []
+   }
+  ],
+  "left": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.left.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.left.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b3.left.p2",
+    "hitboxes": []
+   }
+  ],
+  "right": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.right.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.right.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b3.right.p2",
+    "hitboxes": []
+   }
+  ],
+  "up": [
+   {
+    "phase": "startup",
+    "ticks": 8,
+    "frame": "boro.b3.up.p0",
+    "hitboxes": []
+   },
+   {
+    "phase": "active",
+    "ticks": 6,
+    "frame": "boro.b3.up.p1",
+    "hitboxes": []
+   },
+   {
+    "phase": "recovery",
+    "ticks": 6,
+    "frame": "boro.b3.up.p2",
+    "hitboxes": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "saor.domina.terrain",
+ "schemaVersion": 1,
+ "id": "escalable",
+ "tag": 4,
+ "name": "Escalable",
+ "note": "Una pared, una enredadera o una escalera: el jugador entra trepando (bloque «trepar» de la hoja), más despacio; los que andan no entran. Trepando usa siempre la fila «facing» del bloque (en la hoja de Boro la de espaldas es la de abajo) y no ataca, no se cubre ni corre.",
+ "cut": false,
+ "lift": "",
+ "cutSe": "",
+ "climb": true,
+ "speedScale": 0.5,
+ "loot": [
+  {
+   "weight": 1,
+   "kind": null
+  }
+ ],
+ "facing": "down"
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "saor.domina.skill",
+ "schemaVersion": 2,
+ "id": "firebottle.flame",
+ "sealed": true,
+ "name": "Botella de fuego (llamas)",
+ "note": "El fuego que deja la botella en algunas casillas de alrededor: sigue quemando un rato y golpea otra vez cada 30 ticks a quien esté encima.",
+ "tool": true,
+ "cast": "player.bottle",
+ "type": "nova",
+ "cooldownTicks": 0,
+ "spawn": {
+  "x": 0,
+  "y": 0
+ },
+ "heightPx": 0,
+ "multiHitTicks": 30,
+ "timeline": {
+  "right": [
+   {
+    "phase": "active",
+    "ticks": 150,
+    "hitboxes": [
+     {
+      "x": -18,
+      "y": -26,
+      "width": 36,
+      "height": 28,
+      "round": true
+     }
+    ]
+   }
+  ]
+ },
+ "sprite": {
+  "image": "img/characters/!Flame.png",
+  "cellWidth": 48,
+  "cellHeight": 48,
+  "frames": [
+   48,
+   49,
+   50,
+   49
+  ],
+  "ticksPerFrame": 6,
+  "scale": 0.75
+ },
+ "visual": {
+  "animationId": 0,
+  "scale": 0.2,
+  "color": "#ff5a1f",
+  "radius": 0
+ },
+ "reactions": {
+  "onHit": {
+   "hitstopTicks": 1,
+   "hitstunTicks": 8,
+   "knockbackPx": 0
+  }
+ }
+}
