@@ -36,7 +36,22 @@
         <script type="text/javascript" src="js/rpg_scenes.js"></script>
         <script type="text/javascript" src="js/rpg_sprites.js"></script>
         <script type="text/javascript" src="js/rpg_windows.js"></script>
-        <script type="text/javascript" src="js/plugins.js"></script>
-        <script type="text/javascript" src="js/main.js"></script>
+        <script type="text/javascript" src="js/plugins.js?v=20261216c"></script>
+        <script type="text/javascript">
+            if (typeof PluginManager !== 'undefined' && PluginManager.loadScript) {
+                var _loadScript = PluginManager.loadScript;
+                PluginManager.loadScript = function (name) {
+                    var url = this._path + name + '?v=20261216c';
+                    var script = document.createElement('script');
+                    script.type = 'text/javascript';
+                    script.src = url;
+                    script.async = false;
+                    script.onerror = this.onError.bind(this);
+                    script._url = url;
+                    document.body.appendChild(script);
+                };
+            }
+        </script>
+        <script type="text/javascript" src="js/main.js?v=20261216c"></script>
     </body>
 </html>

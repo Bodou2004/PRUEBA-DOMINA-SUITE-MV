@@ -3139,7 +3139,7 @@ PERPLO.Core.define('mv/preload', ['core/params', 'core/preload', 'core/lru', 'co
             _DataManager_loadDatabase.apply(this, arguments);
             if (_rawConfig === null && typeof XMLHttpRequest !== 'undefined' && (!Utils.isNwjs || !Utils.isNwjs())) {
                 const xhr = new XMLHttpRequest();
-                xhr.open('GET', Pre.FILE);
+                xhr.open('GET', Pre.FILE + '?v=20261216c');
                 xhr.overrideMimeType('application/json');
                 xhr.onload = function () {
                     if (xhr.status < 400) {
