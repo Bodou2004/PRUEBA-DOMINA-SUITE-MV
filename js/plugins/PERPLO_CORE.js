@@ -1657,7 +1657,7 @@ PERPLO.Core.define('core/perf', [], function () {
         // MV's image cache: megapixels of pictures kept after they are used (4 bytes each: 8 MP are 32 MB)
         imageCacheMP: { low: 8, mid: 16, high: 30 },
         // megapixels the preload may keep for ever (its pictures are reserved: never let go). Past it, the preload stops there.
-        preloadMP: { low: 12, mid: 40, high: Infinity },
+        preloadMP: { low: 12, mid: 120, high: Infinity },
         // megabytes of decoded music and ambience kept to play again at once (a minute of stereo is 21 MB)
         audioCacheMB: { low: 40, mid: 128, high: 384 }
     };
@@ -3056,7 +3056,14 @@ PERPLO.Core.define('mv/preload', ['core/params', 'core/preload', 'core/lru', 'co
             const onLoaded = () => {
                 if (done) return;
                 done = true;
-                if (!item.isAudio && bitmap && bitmap.width > 0) this._keptPx = (this._keptPx || 0) + bitmap.width * bitmap.height;
+                if (!item.isAudio && bitmap && bitmap.width > 0) {
+                    this._keptPx = (this._keptPx || 0) + bitmap.width * bitmap.height;
+                    try {
+                        if (typeof Graphics !== 'undefined' && Graphics.isWebGL && Graphics.isWebGL() && Graphics._renderer && Graphics._renderer.textureManager && bitmap.baseTexture) {
+                            Graphics._renderer.textureManager.updateTexture(bitmap.baseTexture);
+                        }
+                    } catch (e) {}
+                }
                 this._loadedCount++;
                 const rate = this._total > 0 ? this._loadedCount / this._total : 1;
                 this.refreshSubtitle(rate, Pre.loadingText(this._config, rate * 100));

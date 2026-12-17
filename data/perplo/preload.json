@@ -14,7 +14,8 @@
  "cacheAudio": [
   "bgm",
   "bgs",
-  "me"
+  "me",
+  "se"
  ],
  "folders": {
   "audio/bgm": {
@@ -184,6 +185,160 @@
     "bust_Lysma",
     "bust_Martín",
     "bust_Mbazren"
+   ]
+  },
+  "img/animations": {
+   "mode": "custom",
+   "files": [
+    [
+     "Cure1",
+     0
+    ],
+    [
+     "Cure4",
+     200
+    ],
+    [
+     "Darkness1",
+     0
+    ],
+    [
+     "Explosion1",
+     0
+    ],
+    [
+     "Explosion2",
+     0
+    ],
+    [
+     "Fire1",
+     0
+    ],
+    [
+     "Fire2",
+     0
+    ],
+    [
+     "Hit1",
+     0
+    ],
+    [
+     "Hit2",
+     0
+    ],
+    [
+     "HitFire",
+     0
+    ],
+    [
+     "Howl",
+     0
+    ],
+    [
+     "Magic1",
+     20
+    ],
+    [
+     "Recovery1",
+     0
+    ],
+    [
+     "Revival1",
+     0
+    ],
+    [
+     "Slash",
+     0
+    ],
+    [
+     "Stick",
+     0
+    ],
+    [
+     "Thunder1",
+     0
+    ],
+    [
+     "Wind1",
+     0
+    ],
+    [
+     "Wind2",
+     0
+    ]
+   ]
+  },
+  "img/saor_domina/effects": {
+   "mode": "custom",
+   "files": [
+    "barril"
+   ]
+  },
+  "img/saor_domina/particles": {
+   "mode": "custom",
+   "files": [
+    "espada_normal_light",
+    "particle_EgoRayo_light",
+    "test_sword_light"
+   ]
+  },
+  "audio/se": {
+   "mode": "custom",
+   "files": [
+    "Attack3",
+    "Battle1",
+    "Blow3",
+    "Collapse1",
+    "Collapse2",
+    "Collapse3",
+    "Collapse4",
+    "Damage4",
+    "Damage5",
+    "Darkness1",
+    "EQUIPARSE",
+    "Evasion1",
+    "Evasion2",
+    "Explosion1",
+    "Explosion2",
+    "Fantasy_UI (1)",
+    "Fantasy_UI (11)",
+    "Fantasy_UI (15)",
+    "Fantasy_UI (27)",
+    "Fantasy_UI (32)",
+    "Fantasy_UI (52)",
+    "Fire1",
+    "Fire2",
+    "Fire3",
+    "Flash2",
+    "Heal3",
+    "Ice1",
+    "Ice2",
+    "Ice5",
+    "Item3",
+    "Magic1",
+    "Magic3",
+    "Miss",
+    "Paralyze1",
+    "Recovery",
+    "Reflection",
+    "Run",
+    "SAOR-sword_swosh",
+    "Saint2",
+    "Sand",
+    "Shop1",
+    "Skill1",
+    "Slash1",
+    "Starlight",
+    "Sword1",
+    "Sword5",
+    "Thunder1",
+    "Thunder2",
+    "Thunder5",
+    "Thunder6",
+    "Thunder8",
+    "Wind2",
+    "Wind3",
+    "Wind5"
    ]
   }
  }
